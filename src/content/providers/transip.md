@@ -59,25 +59,25 @@ referringSubnets: { now: 8973, before: 8948 }
 wikidata: Q62023047
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-11-30
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q62023047', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q62023047', checkedAt: 2026-11-30 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: greenWebId, url: 'https://app.greenweb.org/directory/#1496', checkedAt: 2026-08-10 }
   - { field: priceFrom, url: 'https://www.transip.eu/web-hosting/', checkedAt: 2026-07-31 }
   - { field: priceTo, url: 'https://www.transip.eu/web-hosting/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.transip.eu/web-hosting/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://www.transip.nl/algemene-voorwaarden/', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://www.transip.nl/algemene-voorwaarden/', checkedAt: 2026-08-02 }
+  - { field: currencies, url: 'https://www.transip.eu/webhosting/', checkedAt: 2026-11-30 }
+  - { field: billingPeriods, url: 'https://www.transip.nl/algemene-voorwaarden/', checkedAt: 2026-11-30 }
+  - { field: billingTiming, url: 'https://www.transip.nl/algemene-voorwaarden/', checkedAt: 2026-11-30 }
   - { field: exitWithin, url: 'https://www.transip.nl/algemene-voorwaarden/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://www.transip.eu/web-hosting/', checkedAt: 2026-07-31 }
-  - { field: regions, url: 'https://www.transip.nl/over-transip/', checkedAt: 2026-08-01 }
-  - { field: founded, url: 'https://www.transip.nl/over-transip/', checkedAt: 2026-08-01 }
+  - { field: pricingModel, url: 'https://www.transip.eu/webhosting/', checkedAt: 2026-11-30 }
+  - { field: regions, url: 'https://www.transip.nl/transip/', checkedAt: 2026-11-30 }
+  - { field: founded, url: 'https://www.transip.nl/transip/', checkedAt: 2026-11-30 }
   - { field: parent, url: 'https://www.transip.nl/over-transip/', checkedAt: 2026-08-01 }
-  - { field: urls, url: 'https://www.transip.nl/algemene-voorwaarden/', checkedAt: 2026-08-01 }
-  - { field: domainRegistration, url: 'https://www.transip.nl/', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://api.transip.nl/rest/docs.html', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://www.transip.nl/email/', checkedAt: 2026-08-12 }
+  - { field: urls, url: 'https://www.transip.nl/algemene-voorwaarden/', checkedAt: 2026-11-30 }
+  - { field: domainRegistration, url: 'https://www.transip.nl/', checkedAt: 2026-11-30 }
+  - { field: dnsHosting, url: 'https://api.transip.nl/rest/docs.html', checkedAt: 2026-11-30 }
+  - { field: emailHosting, url: 'https://www.transip.nl/email-hosting/', checkedAt: 2026-11-30 }
 figure:
   emoji: 🌷
   color: rgb(50, 184, 168)
