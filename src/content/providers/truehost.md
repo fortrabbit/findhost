@@ -37,15 +37,15 @@ emailHosting: included
 referringSubnets: { now: 294, before: 294 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-11-30
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: runtimes, url: 'https://truehost.co.ke', checkedAt: 2026-07-31 }
-  - { field: currencies, url: 'https://truehost.co.ke', checkedAt: 2026-07-31 }
-  - { field: software, url: 'https://truehost.co.ke', checkedAt: 2026-07-31 }
-  - { field: domainRegistration, url: 'https://truehost.co.ke/domain-names/', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://truehost.co.ke/web-hosting/', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://truehost.co.ke/web-hosting/', checkedAt: 2026-08-12 }
+  - { field: currencies, url: 'https://truehost.co.ke', checkedAt: 2026-11-30 }
+  - { field: software, url: 'https://truehost.co.ke', checkedAt: 2026-11-30 }
+  - { field: domainRegistration, url: 'https://truehost.co.ke/', checkedAt: 2026-11-30 }
+  - { field: dnsHosting, url: 'https://truehost.co.ke/hosting/', checkedAt: 2026-11-30 }
+  - { field: emailHosting, url: 'https://truehost.co.ke/hosting/', checkedAt: 2026-11-30 }
 figure:
   emoji: 🇰🇪
   color: rgb(31, 127, 31)
