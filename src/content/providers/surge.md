@@ -21,7 +21,7 @@ audience:
 freeTier: permanent
 regions: null
 domainRegistration: none
-dnsHosting: none
+dnsHosting: included
 cdnIncluded: included
 collaboration: team
 favorite: true
@@ -29,18 +29,18 @@ favoriteNote: Nothing here puts less between a folder and the web.
 referringSubnets: { now: 2597, before: 2575 }
 status: active
 addedAt: 2026-08-08
-checkedAt: 2026-08-12
+checkedAt: 2026-12-01
 cliTool: official
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://surge.sh', checkedAt: 2026-08-08 }
-  - { field: freeTier, url: 'https://surge.sh', checkedAt: 2026-08-08 }
-  - { field: runtimes, url: 'https://surge.sh', checkedAt: 2026-08-08 }
-  - { field: cliTool, url: 'https://surge.sh', checkedAt: 2026-08-09 }
-  - { field: domainRegistration, url: 'https://surge.sh', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://surge.sh', checkedAt: 2026-08-12 }
-  - { field: cdnIncluded, url: 'https://surge.sh', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://surge.sh', checkedAt: 2026-08-12 }
+  - { field: category, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: freeTier, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: runtimes, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: cliTool, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: domainRegistration, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: dnsHosting, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: cdnIncluded, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: collaboration, url: 'https://surge.sh', checkedAt: 2026-12-01 }
 figure:
   emoji: 🌐
   color: rgb(52, 168, 219)
