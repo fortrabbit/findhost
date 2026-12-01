@@ -189,3 +189,5 @@
 2026-11-29	maxcluster	confirmed	Home read; links a public Preisliste, not read; no sources to compare, nothing changed
 2026-11-30	truehost	confirmed	Home, domain and hosting pages read; currencies, software, DNS, email re-dated; redirected sources repointed; PHP not on home page, runtimes left
 2026-11-30	transip	confirmed	Terms, webhosting, email, docs, Wikidata read; sources re-dated; price bands not compared (EUR vs USD); parent not on cited page
+2026-12-01	hyperstack	confirmed	Home, pricing, status, terms and docs read; sources re-dated; apiAvailable source moved from redirect to introduction page
+2026-12-01	surge	confirmed	Home read; dnsHosting none -> included on the page's own name-server statement; sources re-dated
