@@ -192,3 +192,4 @@
 2026-12-01	hyperstack	confirmed	Home, pricing, status, terms and docs read; sources re-dated; apiAvailable source moved from redirect to introduction page
 2026-12-01	surge	confirmed	Home read; dnsHosting none -> included on the page's own name-server statement; sources re-dated
 2026-12-02	supabase	confirmed	Home, pricing, status, terms, docs, regions, company, SLA, environments and Wikidata read; no field changed; sources re-dated; SLA and environments sources repointed after redirects; Majestic is script-owned
+2026-12-02	sliplane	confirmed	Home, pricing, terms, docs and legal read; prices, currencies, regions, billing periods, free trial and contract terms match; sources re-dated; exitWithin left dated as the 30-day contract notice in terms 2.7 may argue for a month, a person decides

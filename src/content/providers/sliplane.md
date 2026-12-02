@@ -55,24 +55,24 @@ collaboration: team
 apiAvailable: public
 referringSubnets: { now: 366, before: 367 }
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-02
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: testDomain, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-12 }
-  - { field: regions, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-01 }
-  - { field: entryPrice, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-01 }
-  - { field: priceTo, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://sliplane.io/terms', checkedAt: 2026-08-02 }
+  - { field: testDomain, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: collaboration, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: regions, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: entryPrice, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: priceFrom, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: priceTo, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: currencies, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: billingPeriods, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: billingTiming, url: 'https://sliplane.io/terms', checkedAt: 2026-12-02 }
   - { field: exitWithin, url: 'https://sliplane.io/terms', checkedAt: 2026-08-02 }
-  - { field: freeTier, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-01 }
-  - { field: pricingModel, url: 'https://sliplane.io/pricing', checkedAt: 2026-08-01 }
-  - { field: urls, url: 'https://sliplane.io/terms', checkedAt: 2026-08-01 }
-  - { field: apiAvailable, url: 'https://sliplane.io', checkedAt: 2026-08-09 }
-  - { field: ownership, url: 'https://sliplane.io/legal', checkedAt: 2026-08-21 }
+  - { field: freeTier, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: pricingModel, url: 'https://sliplane.io/pricing', checkedAt: 2026-12-02 }
+  - { field: urls, url: 'https://sliplane.io/terms', checkedAt: 2026-12-02 }
+  - { field: apiAvailable, url: 'https://sliplane.io', checkedAt: 2026-12-02 }
+  - { field: ownership, url: 'https://sliplane.io/legal', checkedAt: 2026-12-02 }
 figure:
   emoji: 🛝
   color: rgb(69, 110, 166)
