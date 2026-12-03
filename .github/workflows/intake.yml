@@ -50,7 +50,7 @@ jobs:
           git checkout main
           git reset -q --hard origin/main
           git merge --no-ff --no-commit origin/claude/intake
-          git rm -rq --ignore-unmatch .intake
+          git rm -rqf --ignore-unmatch .intake
           git commit -m "Merge stubs from the intake routine"
       - run: pnpm install --frozen-lockfile
       - run: pnpm run check
