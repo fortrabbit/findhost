@@ -163,6 +163,12 @@ blacknight:
   page: https://www.blacknight.com
   fetchedAt: 2026-10-20
   fills: true
+blitz-cloud:
+  kind: favicon
+  image: https://blitz.cloud/icon.svg?icon.1oqvg6_ecftpm.svg
+  page: https://blitz.cloud
+  fetchedAt: 2026-12-03
+  fills: true
 block:
   kind: favicon
   image: https://block.xyz/apple-touch-icon.png
@@ -877,6 +883,11 @@ knownhost:
   image: https://www.knownhost.com/assets/images/icons/favicon/android-icon-192x192.png?v=3
   page: https://www.knownhost.com
   fetchedAt: 2026-10-20
+komuta:
+  kind: favicon
+  image: https://www.komuta.io/icon.png?icon.3tyzimhupi2z4.png
+  page: https://www.komuta.io
+  fetchedAt: 2026-12-03
 koyeb:
   kind: mark
   image: https://www.koyeb.com/favicon/apple-touch-icon.png
@@ -1142,6 +1153,12 @@ packetra:
   image: https://packetra.com/favicon-64x64.png
   page: https://packetra.com
   fetchedAt: 2026-10-20
+  fills: true
+pageree:
+  kind: favicon
+  image: https://pageree.com/favicon.svg
+  page: https://pageree.com
+  fetchedAt: 2026-12-03
   fills: true
 pantheon:
   kind: favicon
