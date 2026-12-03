@@ -36,15 +36,14 @@ regions:
   - BR
   - CL
   - GB
-  - BE
+  - ES
+  - SE
   - NL
   - DE
   - CH
-  - FI
+  - AE
   - IN
   - SG
-  - HK
-  - TW
   - JP
   - KR
   - AU
@@ -56,25 +55,25 @@ staging: included
 apiAvailable: public
 mcpServer: official
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-03
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: testDomain, url: 'https://docs.sevalla.com/applications/domains/', checkedAt: 2026-08-12 }
+  - { field: testDomain, url: 'https://docs.sevalla.com/domains/overview', checkedAt: 2026-12-03 }
   - { field: staging, url: 'https://sevalla.com/pricing/', checkedAt: 2026-08-12 }
   - { field: hqCountry, url: 'https://sevalla.com', checkedAt: 2026-08-09 }
-  - { field: priceFrom, url: 'https://sevalla.com/pricing/', checkedAt: 2026-08-02 }
+  - { field: priceFrom, url: 'https://sevalla.com/pricing/', checkedAt: 2026-12-03 }
   - { field: priceTo, url: 'https://docs.sevalla.com/billing/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://sevalla.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://docs.sevalla.com/billing/', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://docs.sevalla.com/billing/', checkedAt: 2026-08-02 }
-  - { field: exitWithin, url: 'https://docs.sevalla.com/billing/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://sevalla.com/pricing/', checkedAt: 2026-07-31 }
-  - { field: freeTier, url: 'https://sevalla.com/pricing/', checkedAt: 2026-07-31 }
-  - { field: entryPrice, url: 'https://sevalla.com/pricing/', checkedAt: 2026-08-01 }
-  - { field: regions, url: 'https://docs.sevalla.com/service-information/data-center-locations', checkedAt: 2026-08-01 }
-  - { field: parent, url: 'https://sevalla.com/pricing/', checkedAt: 2026-08-01 }
-  - { field: apiAvailable, url: 'https://sevalla.com', checkedAt: 2026-08-09 }
-  - { field: mcpServer, url: 'https://sevalla.com', checkedAt: 2026-08-09 }
+  - { field: currencies, url: 'https://sevalla.com/pricing/', checkedAt: 2026-12-03 }
+  - { field: billingPeriods, url: 'https://docs.sevalla.com/billing/overview', checkedAt: 2026-12-03 }
+  - { field: billingTiming, url: 'https://docs.sevalla.com/billing/overview', checkedAt: 2026-12-03 }
+  - { field: exitWithin, url: 'https://docs.sevalla.com/billing/overview', checkedAt: 2026-12-03 }
+  - { field: pricingModel, url: 'https://sevalla.com/pricing/', checkedAt: 2026-12-03 }
+  - { field: freeTier, url: 'https://sevalla.com/pricing/', checkedAt: 2026-12-03 }
+  - { field: entryPrice, url: 'https://sevalla.com/pricing/', checkedAt: 2026-12-03 }
+  - { field: regions, url: 'https://docs.sevalla.com/platform/locations', checkedAt: 2026-12-03 }
+  - { field: parent, url: 'https://sevalla.com/pricing/', checkedAt: 2026-12-03 }
+  - { field: apiAvailable, url: 'https://sevalla.com', checkedAt: 2026-12-03 }
+  - { field: mcpServer, url: 'https://sevalla.com', checkedAt: 2026-12-03 }
 figure:
   emoji: ⛈️
   color: rgb(42, 109, 178)
