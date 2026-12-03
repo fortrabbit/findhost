@@ -21,6 +21,10 @@ const lines = git('diff', '--name-status', '--no-renames', `${base}...${head}`).
 const refused: string[] = [];
 for (const line of lines) {
   const [state, path] = line.split('\t');
+  if (state === 'A' && !git('ls-tree', head, '--', path).startsWith('100644 ')) {
+    refused.push(`${path}: not a plain file`);
+    continue;
+  }
   if (state === 'A' && /^\.intake\/\d+\.md$/.test(path)) {
     const first = git('show', `${head}:${path}`).split('\n')[0].trim();
     if (first !== 'close' && first !== 'keep') refused.push(`${path}: first line must be close or keep`);

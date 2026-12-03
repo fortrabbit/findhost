@@ -20,6 +20,8 @@ pnpm install --frozen-lockfile
 date -u +%F    # today, for addedAt, checkedAt and every sources entry
 ```
 
+If `git ls-remote --heads origin claude/intake` prints a line, an earlier run's push was never merged: stop and report that, and do nothing else. The Action's log on GitHub says why, and a person clears it.
+
 Everything goes to one branch, `claude/intake`. A GitHub Action (`.github/workflows/intake.yml`) runs `scripts/intake-guard.ts` and the full CI on it, merges the records into `main`, then posts the answers and closes what they say to close. Never push to `main`, never force a push.
 
 ## 2. Collect
