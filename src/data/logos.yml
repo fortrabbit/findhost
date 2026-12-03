@@ -741,6 +741,11 @@ hostpoint:
   page: https://hostpoint.ch
   fetchedAt: 2026-10-20
   fills: true
+hostsharing:
+  kind: favicon
+  image: https://www.hostsharing.net/android-chrome-512x512.png
+  page: https://www.hostsharing.net
+  fetchedAt: 2026-12-03
 hosttech:
   kind: favicon
   image: https://www.hosttech.ch/wp-content/uploads/fbrfg/apple-touch-icon.png

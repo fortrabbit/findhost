@@ -14,7 +14,6 @@ hqCountry: DE
 sshAccess: root
 entryPrice: { amount: 8.4, currency: EUR, period: month }
 priceFrom: sm
-status: stub
 addedAt: 2026-12-03
 checkedAt: 2026-12-03
 sources:
