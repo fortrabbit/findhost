@@ -55,7 +55,7 @@ managedDatabases:
   - redis
 pricingModel: fixed-tier
 priceFrom: md
-priceTo: xl
+priceTo: 2xl
 currencies:
   - NZD
 billingPeriods:
@@ -95,36 +95,36 @@ certifications:
 collaboration: clients
 referringSubnets: { now: 268, before: 278 }
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-03
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: regions, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-08-01 }
-  - { field: regions, url: 'https://sitehost.nz/about', checkedAt: 2026-08-01 }
-  - { field: founded, url: 'https://sitehost.nz/about', checkedAt: 2026-08-01 }
-  - { field: hqCountry, url: 'https://sitehost.nz/about', checkedAt: 2026-08-01 }
-  - { field: ownership, url: 'https://sitehost.nz/about', checkedAt: 2026-08-01 }
-  - { field: supportHours, url: 'https://sitehost.nz/about', checkedAt: 2026-08-01 }
-  - { field: entryPrice, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-08-01 }
-  - { field: priceTo, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://sitehost.nz/about/terms', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://sitehost.nz/about/terms', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://sitehost.nz/about/terms', checkedAt: 2026-08-02 }
+  - { field: regions, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-12-03 }
+  - { field: regions, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: founded, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: hqCountry, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: ownership, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: supportHours, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: entryPrice, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-12-03 }
+  - { field: priceFrom, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-12-03 }
+  - { field: priceTo, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-12-03 }
+  - { field: currencies, url: 'https://sitehost.nz/about/policies-compliance/terms-and-conditions', checkedAt: 2026-12-03 }
+  - { field: billingPeriods, url: 'https://sitehost.nz/about/policies-compliance/terms-and-conditions', checkedAt: 2026-12-03 }
+  - { field: billingTiming, url: 'https://sitehost.nz/about/policies-compliance/terms-and-conditions', checkedAt: 2026-12-03 }
   - { field: exitWithin, url: 'https://sitehost.nz/about/terms', checkedAt: 2026-08-02 }
-  - { field: urls, url: 'https://sitehost.nz/about/terms', checkedAt: 2026-08-01 }
-  - { field: domainRegistration, url: 'https://sitehost.nz/about', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://sitehost.nz/about', checkedAt: 2026-08-12 }
-  - { field: category, url: 'https://sitehost.nz/about', checkedAt: 2026-09-06 }
-  - { field: category, url: 'https://sitehost.nz/hosting/dedicated-servers', checkedAt: 2026-09-06 }
-  - { field: gpuCapacity, url: 'https://sitehost.nz/services/ai-platform', checkedAt: 2026-09-24 }
-  - { field: gpuCapacity, url: 'https://sitehost.nz/hosting/gpu-hosting', checkedAt: 2026-09-24 }
-  - { field: backupsIncluded, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-09-06 }
-  - { field: moneyBack, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-09-06 }
-  - { field: paymentMethods, url: 'https://sitehost.nz/about/terms', checkedAt: 2026-09-06 }
-  - { field: sla, url: 'https://sitehost.nz/about/terms', checkedAt: 2026-09-06 }
-  - { field: certifications, url: 'https://sitehost.nz/about/policies-compliance/compliance-certifications', checkedAt: 2026-09-06 }
-  - { field: collaboration, url: 'https://kb.sitehost.nz/account/account-contacts', checkedAt: 2026-09-06 }
-  - { field: collaboration, url: 'https://kb.sitehost.nz/account/sub-accounts', checkedAt: 2026-09-06 }
+  - { field: urls, url: 'https://sitehost.nz/about/policies-compliance/terms-and-conditions', checkedAt: 2026-12-03 }
+  - { field: domainRegistration, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: emailHosting, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: category, url: 'https://sitehost.nz/about', checkedAt: 2026-12-03 }
+  - { field: category, url: 'https://sitehost.nz/hosting/dedicated-servers', checkedAt: 2026-12-03 }
+  - { field: gpuCapacity, url: 'https://sitehost.nz/services/ai-platform', checkedAt: 2026-12-03 }
+  - { field: gpuCapacity, url: 'https://sitehost.nz/hosting/gpu-hosting', checkedAt: 2026-12-03 }
+  - { field: backupsIncluded, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-12-03 }
+  - { field: moneyBack, url: 'https://sitehost.nz/hosting/cloud-containers', checkedAt: 2026-12-03 }
+  - { field: paymentMethods, url: 'https://sitehost.nz/about/policies-compliance/terms-and-conditions', checkedAt: 2026-12-03 }
+  - { field: sla, url: 'https://sitehost.nz/about/policies-compliance/terms-and-conditions', checkedAt: 2026-12-03 }
+  - { field: certifications, url: 'https://sitehost.nz/about/policies-compliance/compliance-certifications', checkedAt: 2026-12-03 }
+  - { field: collaboration, url: 'https://kb.sitehost.nz/account/account-contacts', checkedAt: 2026-12-03 }
+  - { field: collaboration, url: 'https://kb.sitehost.nz/account/sub-accounts', checkedAt: 2026-12-03 }
 figure:
   emoji: 🥝
   color: rgb(63, 172, 109)
