@@ -193,3 +193,4 @@
 2026-12-01	surge	confirmed	Home read; dnsHosting none -> included on the page's own name-server statement; sources re-dated
 2026-12-02	supabase	confirmed	Home, pricing, status, terms, docs, regions, company, SLA, environments and Wikidata read; no field changed; sources re-dated; SLA and environments sources repointed after redirects; Majestic is script-owned
 2026-12-02	sliplane	confirmed	Home, pricing, terms, docs and legal read; prices, currencies, regions, billing periods, free trial and contract terms match; sources re-dated; exitWithin left dated as the 30-day contract notice in terms 2.7 may argue for a month, a person decides
+2026-12-03	sitehost	confirmed	Home, pricing, terms (moved to new URL), about, dedicated, AI, GPU, certifications and KB read; priceTo xl -> 2xl on cited prices; sources re-dated; exitWithin left, 30-day notice vs a quarter needs a person
