@@ -20,7 +20,7 @@ regions:
 referringSubnets: { now: 611, before: 604 }
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-04
 figure:
   emoji: 🇮🇹
   color: rgb(45, 126, 87)
@@ -28,12 +28,12 @@ figure:
   text: Italian cloud, part of the DHH group.
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: founded, url: 'https://seeweb.it/en/', checkedAt: 2026-08-12 }
-  - { field: hqCountry, url: 'https://seeweb.it/en/', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://seeweb.it/en/', checkedAt: 2026-08-12 }
-  - { field: regions, url: 'https://seeweb.it/en/', checkedAt: 2026-08-12 }
-  - { field: category, url: 'https://seeweb.it/en/', checkedAt: 2026-08-12 }
-  - { field: gpuCapacity, url: 'https://www.seeweb.it/en/products/cloud-server-gpu', checkedAt: 2026-09-24 }
+  - { field: founded, url: 'https://seeweb.it/en/', checkedAt: 2026-12-04 }
+  - { field: hqCountry, url: 'https://seeweb.it/en/', checkedAt: 2026-12-04 }
+  - { field: ownership, url: 'https://seeweb.it/en/', checkedAt: 2026-12-04 }
+  - { field: regions, url: 'https://seeweb.it/en/', checkedAt: 2026-12-04 }
+  - { field: category, url: 'https://seeweb.it/en/', checkedAt: 2026-12-04 }
+  - { field: gpuCapacity, url: 'https://www.seeweb.it/en/products/cloud-server-gpu', checkedAt: 2026-12-04 }
 ai: authored
 gpuCapacity:
   - instances
