@@ -56,7 +56,7 @@ staging: included
 referringSubnets: { now: 434, before: 440 }
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-04
 figure:
   emoji: ⚡
   color: rgb(38, 96, 150)
@@ -64,25 +64,25 @@ figure:
   text: Norwegian host sold on page speed.
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: hqCountry, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: runtimes, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: software, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: deployMethods, url: 'https://servebolt.com/help/', checkedAt: 2026-08-12 }
-  - { field: sshAccess, url: 'https://servebolt.com/help/', checkedAt: 2026-08-12 }
-  - { field: managedDatabases, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: supportChannels, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: supportHours, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: audience, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: useCases, url: 'https://servebolt.com', checkedAt: 2026-08-12 }
-  - { field: priceFrom, url: 'https://servebolt.com/pricing', checkedAt: 2026-08-12 }
+  - { field: category, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: hqCountry, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: ownership, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: runtimes, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: software, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: deployMethods, url: 'https://servebolt.com/help/', checkedAt: 2026-12-04 }
+  - { field: sshAccess, url: 'https://servebolt.com/help/', checkedAt: 2026-12-04 }
+  - { field: managedDatabases, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: supportChannels, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: supportHours, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: audience, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: useCases, url: 'https://servebolt.com', checkedAt: 2026-12-04 }
+  - { field: priceFrom, url: 'https://servebolt.com/pricing', checkedAt: 2026-12-04 }
   - { field: entryPrice, url: 'https://servebolt.com/pricing', checkedAt: 2026-08-12 }
   - { field: currencies, url: 'https://servebolt.com/pricing', checkedAt: 2026-08-12 }
-  - { field: billingPeriods, url: 'https://servebolt.com/pricing', checkedAt: 2026-08-12 }
-  - { field: gdprDpa, url: 'https://servebolt.com/legal', checkedAt: 2026-08-12 }
-  - { field: cdnIncluded, url: 'https://servebolt.com/pricing', checkedAt: 2026-08-12 }
-  - { field: staging, url: 'https://servebolt.com/pricing', checkedAt: 2026-08-12 }
+  - { field: billingPeriods, url: 'https://servebolt.com/pricing', checkedAt: 2026-12-04 }
+  - { field: gdprDpa, url: 'https://servebolt.com/legal', checkedAt: 2026-12-04 }
+  - { field: cdnIncluded, url: 'https://servebolt.com/pricing', checkedAt: 2026-12-04 }
+  - { field: staging, url: 'https://servebolt.com/pricing', checkedAt: 2026-12-04 }
 ai: authored
 ---
 
