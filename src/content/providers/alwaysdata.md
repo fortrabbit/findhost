@@ -36,6 +36,7 @@ software:
   - joomla
   - laravel
   - symfony
+  - kirby
 runtimes:
   - php
   - node
@@ -73,6 +74,7 @@ status: active
 addedAt: 2026-07-31
 checkedAt: 2026-10-20
 sources:
+  - { field: software, url: 'https://www.alwaysdata.com/en/marketplace/kirby/', checkedAt: 2026-12-04 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: greenWebId, url: 'https://app.greenweb.org/directory/#1242', checkedAt: 2026-08-10 }
   - { field: priceFrom, url: 'https://www.alwaysdata.com/en/offers/plus/', checkedAt: 2026-10-20 }

@@ -39,6 +39,7 @@ software:
   - nextcloud
   - express
   - nextjs
+  - kirby
 runtimes:
   - php
   - node
@@ -82,6 +83,7 @@ collaboration: clients
 addedAt: 2026-07-31
 checkedAt: 2026-10-06
 sources:
+  - { field: software, url: 'https://www.mittwald.de/mstudio/container-hosting/container-vorlagen/kirby', checkedAt: 2026-12-04 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: greenWebId, url: 'https://app.greenweb.org/directory/#1383', checkedAt: 2026-08-10 }
   - { field: software, url: 'https://www.mittwald.de/webhosting', checkedAt: 2026-08-09 }

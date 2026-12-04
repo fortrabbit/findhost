@@ -32,11 +32,14 @@ pricingModel: fixed-tier
 renewalMultiple: 1.3
 contractMinimum: none
 referringSubnets: { now: 1006, before: 1017 }
+software:
+  - kirby
 status: active
 hqCountry: US
 addedAt: 2026-07-31
 checkedAt: 2026-11-17
 sources:
+  - { field: software, url: 'https://knownhost.com/kirbycms-hosting', checkedAt: 2026-12-04 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: hqCountry, url: 'https://www.knownhost.com/contact', checkedAt: 2026-11-17 }
   - { field: regions, url: 'https://www.knownhost.com/network', checkedAt: 2026-11-17 }

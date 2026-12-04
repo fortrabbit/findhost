@@ -19,6 +19,7 @@ useCases:
   - cms
 software:
   - wordpress
+  - kirby
 priceFrom: xs
 billingPeriods:
   - monthly
@@ -44,6 +45,7 @@ collaboration: team
 addedAt: 2026-07-31
 checkedAt: 2026-09-09
 sources:
+  - { field: software, url: 'https://kb.hosting.com/docs/kirby', checkedAt: 2026-12-04 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: parent, url: 'https://www.oakleycapital.com/our-companies/hostingcom', checkedAt: 2026-09-11 }
   - { field: ownership, url: 'https://www.oakleycapital.com/our-companies/hostingcom', checkedAt: 2026-09-11 }
