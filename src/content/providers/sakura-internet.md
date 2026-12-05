@@ -47,19 +47,19 @@ referringSubnets: { now: 2463, before: 2412 }
 wikidata: Q11267769
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-05
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q11267769', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q11267769', checkedAt: 2026-12-05 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://sakura.ad.jp/', checkedAt: 2026-08-12 }
+  - { field: category, url: 'https://sakura.ad.jp/', checkedAt: 2026-12-05 }
   - { field: infraContract, url: 'https://sakura.ad.jp/', checkedAt: 2026-08-12 }
   - { field: whoManagesOs, url: 'https://help.sakura.ad.jp', checkedAt: 2026-08-12 }
-  - { field: sshAccess, url: 'https://sakura.ad.jp/', checkedAt: 2026-08-12 }
+  - { field: sshAccess, url: 'https://sakura.ad.jp/', checkedAt: 2026-12-05 }
   - { field: regions, url: 'https://sakura.ad.jp/', checkedAt: 2026-08-12 }
   - { field: certifications, url: 'https://sakura.ad.jp/', checkedAt: 2026-08-12 }
   - { field: supportChannels, url: 'https://help.sakura.ad.jp', checkedAt: 2026-08-12 }
   - { field: supportHours, url: 'https://help.sakura.ad.jp', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://www.sakura.ad.jp/corporate/en/ir/', checkedAt: 2026-08-21 }
+  - { field: ownership, url: 'https://www.sakura.ad.jp/corporate/en/ir/', checkedAt: 2026-12-05 }
   - { field: gpuCapacity, url: 'https://ai.sakura.ad.jp/gpu/', checkedAt: 2026-09-24 }
   - { field: gpuCapacity, url: 'https://ai.sakura.ad.jp/gpu/koukaryoku-dok/', checkedAt: 2026-09-24 }
   - { field: gpuCapacity, url: 'https://ai.sakura.ad.jp/sakura-ai/ai-engine/', checkedAt: 2026-09-24 }
