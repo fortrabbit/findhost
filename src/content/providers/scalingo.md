@@ -76,21 +76,21 @@ staging: included
 testDomain: included
 collaboration: team
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-05
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: regions, url: 'https://doc.scalingo.com/platform/internals/regions', checkedAt: 2026-08-01 }
+  - { field: regions, url: 'https://doc.scalingo.com/platform/internals/regions', checkedAt: 2026-12-05 }
   - { field: freeTier, url: 'https://scalingo.com/pricing', checkedAt: 2026-08-01 }
-  - { field: pricingModel, url: 'https://scalingo.com/pricing', checkedAt: 2026-08-01 }
-  - { field: infraContract, url: 'https://doc.scalingo.com/platform/internals/regions', checkedAt: 2026-08-01 }
-  - { field: currencies, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-08-02 }
-  - { field: exitWithin, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-08-02 }
+  - { field: pricingModel, url: 'https://scalingo.com/pricing', checkedAt: 2026-12-05 }
+  - { field: infraContract, url: 'https://doc.scalingo.com/platform/internals/regions', checkedAt: 2026-12-05 }
+  - { field: currencies, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-12-05 }
+  - { field: billingPeriods, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-12-05 }
+  - { field: billingTiming, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-12-05 }
+  - { field: exitWithin, url: 'https://scalingo.com/general-terms-and-conditions', checkedAt: 2026-12-05 }
   - { field: staging, url: 'https://doc.scalingo.com/', checkedAt: 2026-08-12 }
   - { field: testDomain, url: 'https://doc.scalingo.com/', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://doc.scalingo.com/', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://scalingo.com/press-releases/scalingo-fundraising-announcement-2024', checkedAt: 2026-08-21 }
+  - { field: collaboration, url: 'https://doc.scalingo.com/', checkedAt: 2026-12-05 }
+  - { field: ownership, url: 'https://scalingo.com/press-releases/scalingo-fundraising-announcement-2024', checkedAt: 2026-12-05 }
 figure:
   emoji: 🥖
   color: rgb(55, 83, 179)
