@@ -48,20 +48,20 @@ wikidata: Q60768699
 status: active
 collaboration: team
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-07
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q60768699', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q60768699', checkedAt: 2026-12-07 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: collaboration, url: 'https://replit.com/pricing', checkedAt: 2026-08-12 }
-  - { field: pricingModel, url: 'https://replit.com/pricing', checkedAt: 2026-07-31 }
-  - { field: priceFrom, url: 'https://replit.com/pricing', checkedAt: 2026-08-02 }
+  - { field: collaboration, url: 'https://replit.com/pricing', checkedAt: 2026-12-07 }
+  - { field: pricingModel, url: 'https://replit.com/pricing', checkedAt: 2026-12-07 }
+  - { field: priceFrom, url: 'https://replit.com/pricing', checkedAt: 2026-12-07 }
   - { field: priceTo, url: 'https://replit.com/pricing', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://replit.com/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://replit.com/pricing', checkedAt: 2026-08-02 }
+  - { field: currencies, url: 'https://replit.com/pricing', checkedAt: 2026-12-07 }
+  - { field: billingPeriods, url: 'https://replit.com/pricing', checkedAt: 2026-12-07 }
   - { field: freeTier, url: 'https://replit.com/pricing', checkedAt: 2026-07-31 }
   - { field: contractMinimum, url: 'https://replit.com/pricing', checkedAt: 2026-07-31 }
-  - { field: entryPrice, url: 'https://replit.com/pricing', checkedAt: 2026-08-01 }
-  - { field: regions, url: 'https://docs.replit.com/cloud-services/deployments/about-deployments', checkedAt: 2026-08-01 }
+  - { field: entryPrice, url: 'https://replit.com/pricing', checkedAt: 2026-12-07 }
+  - { field: regions, url: 'https://docs.replit.com/learn/projects-and-artifacts/replit-deployments', checkedAt: 2026-12-07 }
 figure:
   emoji: 🧑‍💻
   color: rgb(178, 75, 42)

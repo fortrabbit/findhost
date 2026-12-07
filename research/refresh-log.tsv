@@ -204,3 +204,4 @@
 2026-12-06	akamai	unreadable	Edge Access Denied (403) on home
 2026-12-06	123-reg	confirmed	Home read; still trading under own name; no status change announced; nothing to compare, the only source is script-owned
 2026-12-07	interserver	unreadable	Cloudflare challenge on home, pricing and terms
+2026-12-07	replit	confirmed	Home, pricing, docs (redirected) and Wikidata read; sources re-dated; status page 403; freeTier and contractMinimum not restated on pricing page, left stale; priceTo left, page lists Pro credit slider up to $2,000
