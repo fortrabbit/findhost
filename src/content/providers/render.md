@@ -51,29 +51,29 @@ cliTool: official
 referringSubnets: { now: 2458, before: 2450 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-07
 staging: included
 testDomain: included
 collaboration: team
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: hqCountry, url: 'https://render.com/about', checkedAt: 2026-07-31 }
-  - { field: staging, url: 'https://render.com/docs/web-services', checkedAt: 2026-08-12 }
-  - { field: testDomain, url: 'https://render.com/docs/web-services', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://render.com/docs/teams', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://render.com/about', checkedAt: 2026-07-31 }
-  - { field: runtimes, url: 'https://render.com/docs/language-support', checkedAt: 2026-07-31 }
-  - { field: deployMethods, url: 'https://render.com/docs/web-services', checkedAt: 2026-07-31 }
+  - { field: hqCountry, url: 'https://render.com/about', checkedAt: 2026-12-07 }
+  - { field: staging, url: 'https://render.com/docs/web-services', checkedAt: 2026-12-07 }
+  - { field: testDomain, url: 'https://render.com/docs/web-services', checkedAt: 2026-12-07 }
+  - { field: collaboration, url: 'https://render.com/docs/platform-features-by-plan', checkedAt: 2026-12-07 }
+  - { field: ownership, url: 'https://render.com/about', checkedAt: 2026-12-07 }
+  - { field: runtimes, url: 'https://render.com/docs/language-support', checkedAt: 2026-12-07 }
+  - { field: deployMethods, url: 'https://render.com/docs/web-services', checkedAt: 2026-12-07 }
   - { field: sshAccess, url: 'https://render.com/docs/ssh', checkedAt: 2026-07-31 }
-  - { field: freeTier, url: 'https://render.com/docs/free', checkedAt: 2026-07-31 }
-  - { field: persistentStorage, url: 'https://render.com/docs/free', checkedAt: 2026-07-31 }
+  - { field: freeTier, url: 'https://render.com/docs/free', checkedAt: 2026-12-07 }
+  - { field: persistentStorage, url: 'https://render.com/docs/free', checkedAt: 2026-12-07 }
   - { field: billingPeriods, url: 'https://render.com/docs/free', checkedAt: 2026-08-02 }
-  - { field: regions, url: 'https://render.com/docs/regions', checkedAt: 2026-07-31 }
-  - { field: managedDatabases, url: 'https://render.com/docs/databases', checkedAt: 2026-07-31 }
-  - { field: apiAvailable, url: 'https://render.com/docs/api', checkedAt: 2026-07-31 }
+  - { field: regions, url: 'https://render.com/docs/regions', checkedAt: 2026-12-07 }
+  - { field: managedDatabases, url: 'https://render.com/docs/postgresql-creating-connecting', checkedAt: 2026-12-07 }
+  - { field: apiAvailable, url: 'https://render.com/docs/api', checkedAt: 2026-12-07 }
   - { field: cliTool, url: 'https://render.com/docs/api', checkedAt: 2026-07-31 }
-  - { field: useCases, url: 'https://render.com/', checkedAt: 2026-07-31 }
-  - { field: audience, url: 'https://render.com/', checkedAt: 2026-07-31 }
+  - { field: useCases, url: 'https://render.com/', checkedAt: 2026-12-07 }
+  - { field: audience, url: 'https://render.com/', checkedAt: 2026-12-07 }
 figure:
   emoji: 🎨
   color: rgb(47, 187, 182)
