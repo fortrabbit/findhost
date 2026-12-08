@@ -55,32 +55,32 @@ favoriteNote: No configuration file, and it charges for what actually ran. Popul
 referringSubnets: { now: 2049, before: 2047 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-08
 staging: included
 collaboration: team
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: pricingModel, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-07-31 }
+  - { field: pricingModel, url: 'https://docs.railway.com/pricing/plans', checkedAt: 2026-12-08 }
   - { field: staging, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://docs.railway.com/reference/teams', checkedAt: 2026-08-12 }
-  - { field: priceFrom, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-08-02 }
+  - { field: collaboration, url: 'https://docs.railway.com/projects/workspaces', checkedAt: 2026-12-08 }
+  - { field: priceFrom, url: 'https://docs.railway.com/pricing/plans', checkedAt: 2026-12-08 }
   - { field: priceTo, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-08-02 }
   - { field: currencies, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-08-02 }
-  - { field: exitWithin, url: 'https://docs.railway.com/reference/pricing/faqs', checkedAt: 2026-08-02 }
-  - { field: freeTier, url: 'https://docs.railway.com/reference/pricing/plans', checkedAt: 2026-07-31 }
-  - { field: regions, url: 'https://docs.railway.com/reference/regions', checkedAt: 2026-07-31 }
-  - { field: managedDatabases, url: 'https://docs.railway.com/reference/databases', checkedAt: 2026-07-31 }
+  - { field: billingPeriods, url: 'https://docs.railway.com/pricing/plans', checkedAt: 2026-12-08 }
+  - { field: billingTiming, url: 'https://docs.railway.com/pricing/plans', checkedAt: 2026-12-08 }
+  - { field: exitWithin, url: 'https://docs.railway.com/pricing/faqs', checkedAt: 2026-12-08 }
+  - { field: freeTier, url: 'https://docs.railway.com/pricing/plans', checkedAt: 2026-12-08 }
+  - { field: regions, url: 'https://docs.railway.com/deployments/regions', checkedAt: 2026-12-08 }
+  - { field: managedDatabases, url: 'https://docs.railway.com/databases/reference', checkedAt: 2026-12-08 }
   - { field: runtimes, url: 'https://railpack.com/', checkedAt: 2026-07-31 }
-  - { field: deployMethods, url: 'https://docs.railway.com/guides/cli', checkedAt: 2026-07-31 }
-  - { field: cliTool, url: 'https://docs.railway.com/guides/cli', checkedAt: 2026-07-31 }
-  - { field: apiAvailable, url: 'https://docs.railway.com/guides/cli', checkedAt: 2026-07-31 }
-  - { field: audience, url: 'https://railway.com/pricing', checkedAt: 2026-07-31 }
-  - { field: useCases, url: 'https://railway.com/pricing', checkedAt: 2026-07-31 }
-  - { field: mcpServer, url: 'https://docs.railway.com/guides/cli', checkedAt: 2026-07-31 }
-  - { field: supportChannels, url: 'https://docs.railway.com/reference/support', checkedAt: 2026-07-31 }
-  - { field: supportTiering, url: 'https://docs.railway.com/reference/support', checkedAt: 2026-07-31 }
+  - { field: deployMethods, url: 'https://docs.railway.com/cli', checkedAt: 2026-12-08 }
+  - { field: cliTool, url: 'https://docs.railway.com/cli', checkedAt: 2026-12-08 }
+  - { field: apiAvailable, url: 'https://docs.railway.com/cli', checkedAt: 2026-12-08 }
+  - { field: audience, url: 'https://railway.com/pricing', checkedAt: 2026-12-08 }
+  - { field: useCases, url: 'https://railway.com/pricing', checkedAt: 2026-12-08 }
+  - { field: mcpServer, url: 'https://docs.railway.com/cli', checkedAt: 2026-12-08 }
+  - { field: supportChannels, url: 'https://docs.railway.com/platform/support', checkedAt: 2026-12-08 }
+  - { field: supportTiering, url: 'https://docs.railway.com/platform/support', checkedAt: 2026-12-08 }
   - { field: ownership, url: 'https://blog.railway.com/p/series-b', checkedAt: 2026-08-21 }
 figure:
   emoji: 🚂
