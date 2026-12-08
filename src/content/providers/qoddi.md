@@ -54,21 +54,21 @@ freeTier: permanent
 referringSubnets: { now: 230, before: 229 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-08
 staging: included
 collaboration: team
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: entryPrice, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-01 }
-  - { field: staging, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-12 }
-  - { field: priceFrom, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-02 }
+  - { field: entryPrice, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
+  - { field: staging, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
+  - { field: collaboration, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
+  - { field: priceFrom, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
+  - { field: priceTo, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
   - { field: currencies, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-02 }
+  - { field: billingPeriods, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
   - { field: billingTiming, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-01 }
-  - { field: freeTier, url: 'https://qoddi.com/pricing/', checkedAt: 2026-08-01 }
+  - { field: pricingModel, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
+  - { field: freeTier, url: 'https://qoddi.com/pricing/', checkedAt: 2026-12-08 }
 figure:
   emoji: 🧮
   color: rgb(79, 144, 160)
