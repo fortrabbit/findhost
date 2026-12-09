@@ -28,6 +28,7 @@ favorite: true
 favoriteNote: Nothing here puts less between a folder and the web.
 referringSubnets: { now: 2597, before: 2575 }
 status: active
+aiSignup: true
 addedAt: 2026-08-08
 checkedAt: 2026-12-01
 cliTool: official
@@ -41,6 +42,7 @@ sources:
   - { field: dnsHosting, url: 'https://surge.sh', checkedAt: 2026-12-01 }
   - { field: cdnIncluded, url: 'https://surge.sh', checkedAt: 2026-12-01 }
   - { field: collaboration, url: 'https://surge.sh', checkedAt: 2026-12-01 }
+  - { field: aiSignup, url: 'https://surge.sh/docs/getting-started', checkedAt: 2026-12-09 }
 figure:
   emoji: 🌐
   color: rgb(52, 168, 219)
