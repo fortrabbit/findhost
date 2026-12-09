@@ -28,6 +28,10 @@ on:
 permissions:
   contents: read
 
+# Commands in the sandbox reach GitHub and nothing else; WebFetch is not a command.
+env:
+  SANDBOX: '{"sandbox":{"network":{"allowedDomains":["github.com","api.github.com"]}}}'
+
 # Its own group: one shared with refresh would cancel a waiting run.
 concurrency:
   group: intake
@@ -57,6 +61,12 @@ jobs:
           node-version: 24
       - run: pnpm install --frozen-lockfile
       - run: npm install -g @anthropic-ai/claude-code@2.1.337
+      # The env scrub runs every command in Claude Code's sandbox, which needs
+      # bubblewrap, socat and unprivileged user namespaces.
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap socat
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
       - run: |
           git config --global user.name "FindHost intake"
           git config --global user.email "noreply@findhost.app"
@@ -66,7 +76,7 @@ jobs:
           CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: 1
         run: |
           claude -p 'Run this exact command and nothing else: printenv CLAUDE_CODE_OAUTH_TOKEN | wc -c > scrub-check.txt' \
-            --model sonnet --allowedTools Bash
+            --model sonnet --settings "$SANDBOX" --allowedTools Bash
           test "$(tr -d ' \n' < scrub-check.txt)" = 0
           rm scrub-check.txt
       - name: Research
@@ -75,7 +85,7 @@ jobs:
           CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: 1
           GH_TOKEN: ${{ github.token }}
         run: |
-          claude -p '/review-submissions' --model sonnet \
+          claude -p '/review-submissions' --model sonnet --settings "$SANDBOX" \
             --disallowedTools 'Read(//proc/**)' \
             --allowedTools Read Glob Grep Edit Write WebFetch \
               'Bash(date -u +%F)' 'Bash(git fetch origin)' 'Bash(git checkout -B work origin/main)' \
