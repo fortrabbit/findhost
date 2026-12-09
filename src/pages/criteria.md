@@ -4,7 +4,7 @@ title: Listing criteria
 published: 2026-10-18
 updated: 2026-12-09
 description: How a hosting provider gets listed on FindHost. An AI research pass checks five criteria against the provider's own pages, then decides whether it adds something the list does not have yet.
-lead: A research pass against five criteria, then one question: does it add something?
+lead: A research pass against five criteria, then the question whether the provider adds something.
 ---
 
 FindHost lists a few hundred hosting providers, each with a reason to be here. Getting in takes one pass with two parts.
