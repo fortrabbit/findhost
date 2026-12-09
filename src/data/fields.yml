@@ -1395,6 +1395,30 @@
     - { id: cloudformation, label: CloudFormation }
     - { id: ansible, label: Ansible }
 
+# Who opens the account. Recorded, not derived from the fields above: folded
+# into `automation`, every record that answers an API or CLI question would read
+# as a checked "no" here, and almost none of them has been checked.
+- id: agentSignup
+  label: Agent sign-up
+  group: Automation
+  facet: agent-signup
+  subject: 'let{|s} {lower}'
+  filterOrder: 22
+  values:
+    - {
+        id: agent,
+        label: The agent itself,
+        short: By the agent,
+        subject: 'let{|s} an AI agent open an account and deploy without a person',
+        titleWith: 'where an AI agent signs up on its own',
+      }
+    - {
+        id: person,
+        label: A person first,
+        subject: 'need{|s} a person to open the account before an agent can work',
+        titleWith: 'where a person signs up first',
+      }
+
 # ------------------------------------------- Validated but never rendered
 
 # Disclosed once in the footer for the whole site. Per record it says who wrote
