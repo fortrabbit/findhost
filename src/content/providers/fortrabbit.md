@@ -87,7 +87,7 @@ supportTiering: all-plans
 apiAvailable: public
 cliTool: official
 mcpServer: official
-agentSignup: person
+aiSignup: false
 greenWebId: 1315
 wikidata: Q141277820
 sla: true
@@ -115,7 +115,7 @@ sources:
   - { field: renewalMultiple, url: 'https://www.fortrabbit.com/pricing', checkedAt: 2026-08-06 }
   - { field: cliTool, url: 'https://www.fortrabbit.com/', checkedAt: 2026-08-05 }
   - { field: mcpServer, url: 'https://www.fortrabbit.com/', checkedAt: 2026-08-05 }
-  - { field: agentSignup, url: 'https://docs.fortrabbit.com/platform/automation/agents', checkedAt: 2026-12-09 }
+  - { field: aiSignup, url: 'https://docs.fortrabbit.com/platform/automation/agents', checkedAt: 2026-12-09 }
   - { field: regions, url: 'https://www.fortrabbit.com/', checkedAt: 2026-10-09 }
   - { field: hqCountry, url: 'https://www.fortrabbit.com/', checkedAt: 2026-10-09 }
   - { field: runsOn, url: 'https://www.fortrabbit.com/', checkedAt: 2026-10-09 }

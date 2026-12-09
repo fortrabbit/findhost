@@ -1385,6 +1385,14 @@
         when: [terraform, cloudformation, ansible],
         titleWith: 'with infrastructure as code',
       }
+    - {
+        id: ai-signup,
+        label: AI sign-up,
+        from: aiSignup,
+        when: ['true'],
+        subject: 'let{|s} an AI agent sign up and deploy before a person does',
+        titleWith: 'where an AI agent signs up on its own',
+      }
 
 - id: iacSupport
   label: Infrastructure as code
@@ -1395,29 +1403,12 @@
     - { id: cloudformation, label: CloudFormation }
     - { id: ansible, label: Ansible }
 
-# Who opens the account. Recorded, not derived from the fields above: folded
-# into `automation`, every record that answers an API or CLI question would read
-# as a checked "no" here, and almost none of them has been checked.
-- id: agentSignup
-  label: Agent sign-up
+# Whether an agent can open the account and deploy before a person signs up,
+# usually with a claim link handed to the person later.
+- id: aiSignup
+  label: AI sign-up
   group: Automation
-  facet: agent-signup
-  subject: 'let{|s} {lower}'
-  filterOrder: 22
-  values:
-    - {
-        id: agent,
-        label: The agent itself,
-        short: By the agent,
-        subject: 'let{|s} an AI agent open an account and deploy without a person',
-        titleWith: 'where an AI agent signs up on its own',
-      }
-    - {
-        id: person,
-        label: A person first,
-        subject: 'need{|s} a person to open the account before an agent can work',
-        titleWith: 'where a person signs up first',
-      }
+  render: yes-no
 
 # ------------------------------------------- Validated but never rendered
 

@@ -362,7 +362,7 @@ const providerFields = z
     cliTool: z.enum(vocabulary('cliTool')).optional(),
     mcpServer: z.enum(vocabulary('mcpServer')).optional(),
     iacSupport: z.array(z.enum(vocabulary('iacSupport'))).optional(),
-    agentSignup: z.enum(vocabulary('agentSignup')).optional(),
+    aiSignup: z.boolean().optional(),
 
     // Meta & provenance
     checkedAt: z.coerce.date().optional(),

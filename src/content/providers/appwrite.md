@@ -49,7 +49,7 @@ apiAvailable: public
 cliTool: official
 referringSubnets: { now: 1058, before: 1050 }
 wikidata: Q127672178
-agentSignup: agent
+aiSignup: true
 addedAt: 2026-07-31
 checkedAt: 2026-10-19
 sources:
@@ -62,7 +62,7 @@ sources:
   - { field: billingPeriods, url: 'https://appwrite.io/pricing', checkedAt: 2026-10-19 }
   - { field: freeTier, url: 'https://appwrite.io/pricing', checkedAt: 2026-10-19 }
   - { field: ownership, url: 'https://appwrite.io/blog/post/oss-journey-blog', checkedAt: 2026-08-21 }
-  - { field: agentSignup, url: 'https://appwrite.io/blog/post/introducing-appwrite-zero', checkedAt: 2026-12-09 }
+  - { field: aiSignup, url: 'https://appwrite.io/blog/post/introducing-appwrite-zero', checkedAt: 2026-12-09 }
 figure:
   emoji: 🧰
   color: rgb(176, 59, 132)

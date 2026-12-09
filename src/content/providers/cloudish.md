@@ -34,7 +34,7 @@ currencies:
 regions:
   - US
 apiAvailable: public
-agentSignup: agent
+aiSignup: true
 addedAt: 2026-12-09
 checkedAt: 2026-12-09
 sources:
@@ -52,7 +52,7 @@ sources:
   - { field: currencies, url: 'https://www.cloudish.ai/instances', checkedAt: 2026-12-09 }
   - { field: regions, url: 'https://www.cloudish.ai/skill.md', checkedAt: 2026-12-09 }
   - { field: apiAvailable, url: 'https://www.cloudish.ai/skill.md', checkedAt: 2026-12-09 }
-  - { field: agentSignup, url: 'https://www.cloudish.ai/skill.md', checkedAt: 2026-12-09 }
+  - { field: aiSignup, url: 'https://www.cloudish.ai/skill.md', checkedAt: 2026-12-09 }
 figure:
   emoji: 🤖
   color: rgb(12, 74, 110)

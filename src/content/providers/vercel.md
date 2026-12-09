@@ -80,7 +80,7 @@ sla: true
 referringSubnets: { now: 10343, before: 10201 }
 wikidata: Q56069184
 status: active
-agentSignup: agent
+aiSignup: true
 addedAt: 2026-07-31
 checkedAt: 2026-08-12
 sources:
@@ -112,7 +112,7 @@ sources:
   - { field: testDomain, url: 'https://vercel.com/docs/deployments/generated-urls', checkedAt: 2026-08-12 }
   - { field: collaboration, url: 'https://vercel.com/docs/accounts', checkedAt: 2026-08-12 }
   - { field: sla, url: 'https://vercel.com/legal/sla', checkedAt: 2026-08-30 }
-  - { field: agentSignup, url: 'https://vercel.com/docs/cli/deploy', checkedAt: 2026-12-09 }
+  - { field: aiSignup, url: 'https://vercel.com/docs/cli/deploy', checkedAt: 2026-12-09 }
 figure:
   emoji: 🔺
   color: rgb(77, 77, 157)

@@ -52,7 +52,7 @@ cliTool: official
 referringSubnets: { now: 2509, before: 2510 }
 wikidata: Q133943318
 status: active
-agentSignup: person
+aiSignup: false
 addedAt: 2026-07-31
 checkedAt: 2026-08-12
 sources:
@@ -77,7 +77,7 @@ sources:
   - { field: deployMethods, url: 'https://fly.io/docs/launch/deploy/', checkedAt: 2026-07-31 }
   - { field: cliTool, url: 'https://fly.io/docs/launch/deploy/', checkedAt: 2026-07-31 }
   - { field: ownership, url: 'https://fly.io/blog/we-raised-a-bunch-of-money/', checkedAt: 2026-08-21 }
-  - { field: agentSignup, url: 'https://fly.io/changelog/agent-accounts-auth-md/', checkedAt: 2026-12-09 }
+  - { field: aiSignup, url: 'https://fly.io/changelog/agent-accounts-auth-md/', checkedAt: 2026-12-09 }
 figure:
   emoji: ✈️
   color: rgb(45, 142, 190)

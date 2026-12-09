@@ -26,7 +26,7 @@ cliTool: official
 referringSubnets: null
 wikidata: Q131417404
 status: active
-agentSignup: agent
+aiSignup: true
 addedAt: 2026-07-31
 checkedAt: 2026-09-08
 sources:
@@ -43,7 +43,7 @@ sources:
   - { field: cliTool, url: 'https://developers.cloudflare.com/workers/', checkedAt: 2026-09-08 }
   - { field: ownership, url: 'https://www.cloudflare.com/about-overview/', checkedAt: 2026-09-08 }
   - { field: gpuCapacity, url: 'https://developers.cloudflare.com/workers-ai/platform/pricing/', checkedAt: 2026-09-24 }
-  - { field: agentSignup, url: 'https://developers.cloudflare.com/workers/platform/claim-deployments/', checkedAt: 2026-12-09 }
+  - { field: aiSignup, url: 'https://developers.cloudflare.com/workers/platform/claim-deployments/', checkedAt: 2026-12-09 }
 figure:
   emoji: 🔶
   color: rgb(180, 120, 60)
