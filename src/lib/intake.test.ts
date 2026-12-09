@@ -113,8 +113,8 @@ describe('a new stub', () => {
     assert.deepEqual(check(stub), []);
   });
 
-  it('names that criterion', () => {
-    assert.ok(check(stub.replace('criterion: 3\n', '')).includes('a stub from intake names the criterion it failed'));
+  it('passes without one when it adds nothing the list lacks', () => {
+    assert.deepEqual(check(stub.replace('criterion: 3\n', '')), []);
   });
 });
 

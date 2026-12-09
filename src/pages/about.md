@@ -32,7 +32,7 @@ A pet project. I may extend it. There are plenty of ideas, from verified real us
 
 ## Listing criteria
 
-FindHost lists a few hundred providers, each with a reason to be here, and many more wait as stubs. A provider gets in when an AI research pass finds it meets five [listing criteria](/criteria/). Nobody reviews it before it goes live.
+FindHost lists a few hundred providers, each with a reason to be here, and many more wait as stubs. A provider gets in when an AI research pass finds it meets five [listing criteria](/criteria/) and adds something the list lacks. Nobody reviews it before it goes live.
 
 ## Favorite records with a ♥️
 

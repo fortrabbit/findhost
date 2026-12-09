@@ -15,7 +15,7 @@ Records live in `src/content/providers/<slug>.md`.
 
 Who gets into the register is on the website: [Listing criteria](https://www.findhost.app/criteria/). This file covers the mechanics only.
 
-A new record is listed when it meets all five criteria, and a stub otherwise. A stub has a page, and stays out of the register, the counts, search, and the sitemap.
+A new record is listed when it meets all five criteria and adds something the list lacks, and a stub otherwise. A stub has a page, and stays out of the register, the counts, search, and the sitemap.
 
 - `status: stub` is a provider checked and not on the full list yet. It will be checked again. A stub that failed one of the criteria names the number in `criterion`.
 

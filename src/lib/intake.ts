@@ -108,9 +108,7 @@ export function recordProblems(id: string, file: string, existingSites: Set<stri
     const cited = new Set(sources.map((source) => source.field));
     for (const key of Object.keys(record))
       if (!uncited.has(key) && !cited.has(key)) problems.push(`${key} has no sources entry`);
-  } else if (record.status === 'stub') {
-    if (typeof record.criterion !== 'number') problems.push('a stub from intake names the criterion it failed');
-  } else {
+  } else if (record.status !== 'stub') {
     problems.push(`status ${String(record.status)} is not written by intake`);
   }
   return problems;
