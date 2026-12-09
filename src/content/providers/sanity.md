@@ -8,6 +8,7 @@ category:
 description: A low-code and no-code site builder in Norway.
 hqCountry: NO
 referringSubnets: { now: 5190, before: 5174 }
+aiSignup: true
 status: stub
 addedAt: 2026-08-12
 checkedAt: 2026-08-12
@@ -19,6 +20,7 @@ figure:
 ai: authored
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
+  - { field: aiSignup, url: 'https://www.sanity.io/docs/getting-started/projects-without-an-account', checkedAt: 2026-12-09 }
 
 ---
 

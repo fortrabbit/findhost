@@ -23,6 +23,7 @@ billingPeriods:
   - monthly
 freeTier: permanent
 moneyBack: none
+aiSignup: true
 status: stub
 addedAt: 2026-10-30
 checkedAt: 2026-10-30
@@ -39,6 +40,7 @@ sources:
   - { field: billingPeriods, url: 'https://deed.page/terms', checkedAt: 2026-10-30 }
   - { field: freeTier, url: 'https://deed.page/pricing', checkedAt: 2026-10-30 }
   - { field: moneyBack, url: 'https://deed.page/terms', checkedAt: 2026-10-30 }
+  - { field: aiSignup, url: 'https://deed.page/', checkedAt: 2026-12-09 }
 figure:
   emoji: 📜
   color: rgb(242, 234, 214)
