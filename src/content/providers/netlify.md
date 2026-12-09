@@ -73,6 +73,7 @@ favoriteNote: Made deploying from a commit ordinary. Everyone else copied it.
 referringSubnets: { now: 7403, before: 7413 }
 wikidata: Q56102498
 status: active
+agentSignup: agent
 addedAt: 2026-07-31
 checkedAt: 2026-08-12
 sources:
@@ -94,6 +95,7 @@ sources:
   - { field: cdnIncluded, url: 'https://www.netlify.com/pricing/', checkedAt: 2026-08-12 }
   - { field: staging, url: 'https://www.netlify.com/pricing/', checkedAt: 2026-08-12 }
   - { field: collaboration, url: 'https://www.netlify.com/pricing/', checkedAt: 2026-08-12 }
+  - { field: agentSignup, url: 'https://www.netlify.com/knowledge-base/publish-and-update-sites-with-the-netlify-cli/', checkedAt: 2026-12-09 }
 figure:
   emoji: 🕸️
   color: rgb(52, 96, 52)

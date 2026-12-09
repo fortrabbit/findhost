@@ -39,6 +39,7 @@ favorite: true
 favoriteNote: Betting that a machine should cost about what a process costs.
 referringSubnets: { now: 737, before: 742 }
 status: active
+agentSignup: person
 addedAt: 2026-08-08
 checkedAt: 2026-08-12
 sources:
@@ -49,6 +50,7 @@ sources:
   - { field: sshAccess, url: 'https://exe.dev', checkedAt: 2026-08-08 }
   - { field: category, url: 'https://exe.dev', checkedAt: 2026-08-08 }
   - { field: apiAvailable, url: 'https://exe.dev', checkedAt: 2026-08-08 }
+  - { field: agentSignup, url: 'https://exe.dev/docs/faq/heisen-connect', checkedAt: 2026-12-09 }
 figure:
   emoji: ⚡
   color: rgb(14, 165, 233)

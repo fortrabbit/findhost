@@ -20,6 +20,7 @@ currencies:
   - USD
 referringSubnets: { now: 1894, before: 1886 }
 status: active
+agentSignup: agent
 addedAt: 2026-08-12
 checkedAt: 2026-08-12
 sources:
@@ -29,6 +30,7 @@ sources:
   - { field: pricingModel, url: 'https://neon.com/pricing', checkedAt: 2026-08-12 }
   - { field: freeTier, url: 'https://neon.com/pricing', checkedAt: 2026-08-12 }
   - { field: ownership, url: 'https://neon.com', checkedAt: 2026-08-12 }
+  - { field: agentSignup, url: 'https://neon.com/docs/reference/claimable-postgres', checkedAt: 2026-12-09 }
 figure:
   emoji: 🟩
   color: rgb(30, 90, 60)

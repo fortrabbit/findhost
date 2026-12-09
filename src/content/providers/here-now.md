@@ -39,6 +39,7 @@ cliTool: official
 supportChannels:
   - email
 status: active
+agentSignup: agent
 addedAt: 2026-09-18
 checkedAt: 2026-09-18
 figure:
@@ -71,6 +72,7 @@ sources:
   - { field: 'object storage', url: 'https://here.now/llms-full.txt', checkedAt: 2026-09-18 }
   - { field: 'editor credits', url: 'https://here.now/pricing.md', checkedAt: 2026-09-18 }
   - { field: 'registrant of record', url: 'https://here.now/pricing.md', checkedAt: 2026-09-18 }
+  - { field: agentSignup, url: 'https://here.now/docs', checkedAt: 2026-12-09 }
 ---
 
 here.now publishes static files to a live URL over an HTTP API, and is written for an AI agent to call rather than for a person to click through. The agent uploads the files and gets back an address on a subdomain of here.now; publishing works without an account at all, and a site published that way is removed after a day unless somebody claims it. Paid plans raise storage, the number of custom domains and the publishing rate limit. The company behind it is Beanstalk AI, a Delaware corporation in San Francisco.
