@@ -209,3 +209,4 @@
 2026-12-08	raiola-networks	unreadable	raiolanetworks.com apex closes the connection (HTTP/2 INTERNAL_ERROR, empty reply) on every path; www and http redirect there
 2026-12-08	railway	confirmed	Home, pricing, FAQ, workspaces, regions, databases, CLI, railpack, support, blog read; 17 sources re-dated and same-domain redirects followed; staging not restated on plans page, runtimes partly, ownership not stated outright, priceTo and currencies unconfirmed, all left stale
 2026-12-08	qoddi	confirmed	Home and pricing read; 8 sources re-dated; currencies and billingTiming not stated on page, left stale
+2026-12-09	proton-mail	confirmed	Home, business pricing, support, Wikidata and ownership blog read; 5 sources re-dated; pricing page shows prices without a region step, prose claim to check (not edited)
