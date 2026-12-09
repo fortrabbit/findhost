@@ -52,23 +52,23 @@ wikidata: Q7263915
 status: active
 testDomain: included
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-09
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q7263915', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q7263915', checkedAt: 2026-12-09 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: testDomain, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-12 }
-  - { field: entryPrice, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-02 }
+  - { field: testDomain, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-12-09 }
+  - { field: entryPrice, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-12-09 }
+  - { field: priceFrom, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-12-09 }
   - { field: priceTo, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://www.pythonanywhere.com/terms/', checkedAt: 2026-08-02 }
+  - { field: currencies, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-12-09 }
+  - { field: billingPeriods, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-12-09 }
+  - { field: billingTiming, url: 'https://www.pythonanywhere.com/terms/', checkedAt: 2026-12-09 }
   - { field: exitWithin, url: 'https://www.pythonanywhere.com/terms/', checkedAt: 2026-08-02 }
-  - { field: freeTier, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-01 }
-  - { field: pricingModel, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-08-01 }
-  - { field: hqCountry, url: 'https://www.pythonanywhere.com/about/company_details/', checkedAt: 2026-08-01 }
-  - { field: ownership, url: 'https://www.pythonanywhere.com/about/company_details/', checkedAt: 2026-08-01 }
-  - { field: parent, url: 'https://www.pythonanywhere.com/about/company_details/', checkedAt: 2026-08-01 }
+  - { field: freeTier, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-12-09 }
+  - { field: pricingModel, url: 'https://www.pythonanywhere.com/pricing/', checkedAt: 2026-12-09 }
+  - { field: hqCountry, url: 'https://www.pythonanywhere.com/about/company_details/', checkedAt: 2026-12-09 }
+  - { field: ownership, url: 'https://www.pythonanywhere.com/about/company_details/', checkedAt: 2026-12-09 }
+  - { field: parent, url: 'https://www.pythonanywhere.com/about/company_details/', checkedAt: 2026-12-09 }
 figure:
   emoji: 🐍
   color: rgb(74, 111, 161)
