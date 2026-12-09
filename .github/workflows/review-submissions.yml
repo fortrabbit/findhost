@@ -94,9 +94,12 @@ jobs:
               'Bash(node scripts/intake-guard.ts origin/main HEAD)' \
               'Bash(gh issue list *)' 'Bash(gh issue view *)' 'Bash(gh pr list *)' 'Bash(gh pr view *)' \
               'Bash(gh pr diff *)' 'Bash(gh api users/*)' \
-            > "$RUNNER_TEMP/report.md"
+            --output-format stream-json --verbose > "$RUNNER_TEMP/transcript.jsonl"
+          jq -r 'select(.type == "result") | .result' "$RUNNER_TEMP/transcript.jsonl" > "$RUNNER_TEMP/report.md"
       - id: bundle
         run: |
+          git status --short --branch
+          git log --oneline -5 work -- 2>/dev/null || echo "no work branch"
           n=$(git rev-list --count origin/main..work 2>/dev/null || echo 0)
           echo "commits=$n" >> "$GITHUB_OUTPUT"
           if [ "$n" != 0 ]; then git bundle create "$RUNNER_TEMP/intake.bundle" origin/main..work; fi
@@ -108,6 +111,7 @@ jobs:
           path: |
             ${{ runner.temp }}/intake.bundle
             ${{ runner.temp }}/report.md
+            ${{ runner.temp }}/transcript.jsonl
 
   merge:
     needs: research
