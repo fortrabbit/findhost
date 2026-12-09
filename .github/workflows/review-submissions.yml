@@ -88,7 +88,7 @@ jobs:
           claude -p '/review-submissions' --model sonnet --settings "$SANDBOX" \
             --disallowedTools 'Read(//proc/**)' \
             --allowedTools Read Glob Grep Edit Write WebFetch \
-              'Bash(date -u +%F)' 'Bash(git fetch origin)' 'Bash(git checkout -B work origin/main)' \
+              'Bash(date -u +%F)' \
               'Bash(git status*)' 'Bash(git log *)' 'Bash(git diff *)' 'Bash(git add *)' 'Bash(git commit *)' \
               'Bash(pnpm exec prettier --write src/content/providers/*)' 'Bash(pnpm run validate)' \
               'Bash(node scripts/intake-guard.ts origin/main HEAD)' \
@@ -98,9 +98,10 @@ jobs:
           jq -r 'select(.type == "result") | .result' "$RUNNER_TEMP/transcript.jsonl" > "$RUNNER_TEMP/report.md"
       - id: bundle
         run: |
+          # The sandbox keeps Claude off .git/HEAD, so it commits on the checkout and the branch is named here.
           git status --short --branch
-          git log --oneline -5 work -- 2>/dev/null || echo "no work branch"
-          n=$(git rev-list --count origin/main..work 2>/dev/null || echo 0)
+          git branch -f work HEAD
+          n=$(git rev-list --count origin/main..work)
           echo "commits=$n" >> "$GITHUB_OUTPUT"
           if [ "$n" != 0 ]; then git bundle create "$RUNNER_TEMP/intake.bundle" origin/main..work; fi
           cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
