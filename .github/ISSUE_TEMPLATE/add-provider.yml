@@ -75,6 +75,6 @@ body:
     id: disclosure
     attributes:
       label: Disclosure
-      description: You may still file this; the disclosure is what lets a reviewer weigh it.
+      description: You may still file this; the disclosure is what lets the research pass weigh it.
       options:
         - label: I work for this provider, or am paid by it.

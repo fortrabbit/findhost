@@ -1,0 +1,179 @@
+# The intake lane. Claude Code answers open provider issues and outside pull
+# requests with .claude/skills/review-submissions/SKILL.md: a record each,
+# listed when all five criteria pass and a stub naming the failed one
+# otherwise, and an answer under .intake/. Nobody reads the result before it
+# ships, so the two jobs never share a token:
+#
+# - research reads strangers' text (issues, provider pages) on a read-only
+#   token, with the Claude token scrubbed from every command it runs, and
+#   hands its commits on as a git bundle;
+# - merge never runs anything from the bundle. It checks it with main's own
+#   scripts/intake-guard.ts, then builds, pushes, pings IndexNow and posts the
+#   answers.
+#
+# Pushes with the default token trigger no other workflow, which is why the
+# checks and the ping run here.
+name: Review submissions
+
+on:
+  schedule:
+    - cron: '17 8 * * 1'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Research only, keep the bundle as an artifact, merge nothing
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# Its own group: one shared with refresh would cancel a waiting run.
+concurrency:
+  group: intake
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
+    outputs:
+      commits: ${{ steps.bundle.outputs.commits }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: latest
+      # No cache: a cache saved here would be restored by the merge job.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: pnpm install --frozen-lockfile
+      - run: npm install -g @anthropic-ai/claude-code@2.1.337
+      - run: |
+          git config --global user.name "FindHost intake"
+          git config --global user.email "noreply@findhost.app"
+      - name: Token is scrubbed
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: 1
+        run: |
+          claude -p 'Run this exact command and nothing else: printenv CLAUDE_CODE_OAUTH_TOKEN | wc -c > scrub-check.txt' \
+            --model sonnet --allowedTools Bash
+          test "$(tr -d ' \n' < scrub-check.txt)" = 0
+          rm scrub-check.txt
+      - name: Research
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          CLAUDE_CODE_SUBPROCESS_ENV_SCRUB: 1
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          claude -p '/review-submissions' --model sonnet \
+            --disallowedTools 'Read(//proc/**)' \
+            --allowedTools Read Glob Grep Edit Write WebFetch \
+              'Bash(date -u +%F)' 'Bash(git fetch origin)' 'Bash(git checkout -B work origin/main)' \
+              'Bash(git status*)' 'Bash(git log *)' 'Bash(git diff *)' 'Bash(git add *)' 'Bash(git commit *)' \
+              'Bash(pnpm exec prettier --write src/content/providers/*)' 'Bash(pnpm run validate)' \
+              'Bash(node scripts/intake-guard.ts origin/main HEAD)' \
+              'Bash(gh issue list *)' 'Bash(gh issue view *)' 'Bash(gh pr list *)' 'Bash(gh pr view *)' \
+              'Bash(gh pr diff *)' 'Bash(gh api users/*)' \
+            > "$RUNNER_TEMP/report.md"
+      - id: bundle
+        run: |
+          n=$(git rev-list --count origin/main..work 2>/dev/null || echo 0)
+          echo "commits=$n" >> "$GITHUB_OUTPUT"
+          if [ "$n" != 0 ]; then git bundle create "$RUNNER_TEMP/intake.bundle" origin/main..work; fi
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: intake
+          if-no-files-found: ignore
+          path: |
+            ${{ runner.temp }}/intake.bundle
+            ${{ runner.temp }}/report.md
+
+  merge:
+    needs: research
+    if: needs.research.outputs.commits != '0' && inputs.dry_run != true
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    steps:
+      # The sitemap the server has now, before this merge's deploy replaces it.
+      - run: curl -fsS https://www.findhost.app/sitemap.xml -o "$RUNNER_TEMP/live-sitemap.xml" || true
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+        with:
+          version: latest
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - uses: actions/download-artifact@v4
+        with:
+          name: intake
+          path: ${{ runner.temp }}/in
+      - name: Guard, with main's copy
+        run: |
+          git bundle verify "$RUNNER_TEMP/in/intake.bundle"
+          git fetch "$RUNNER_TEMP/in/intake.bundle" work:refs/intake/work
+          node scripts/intake-guard.ts origin/main refs/intake/work
+          mkdir -p "$RUNNER_TEMP/answers"
+          if git cat-file -e refs/intake/work:.intake 2>/dev/null; then
+            git archive refs/intake/work .intake | tar -x -C "$RUNNER_TEMP/answers" --strip-components=1
+          fi
+      - name: Merge, without the answers
+        run: |
+          git config user.name "FindHost intake"
+          git config user.email "noreply@findhost.app"
+          git merge --no-ff --no-commit refs/intake/work
+          git rm -rqf --ignore-unmatch .intake
+          git commit -m "Merge records from the intake run"
+      - run: pnpm run check
+      - run: pnpm run test
+      - run: pnpm run build
+      - run: pnpm run validate
+      - run: pnpm run linkcheck:internal
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm run test:e2e
+      # Refresh may have moved main while this built.
+      - name: Push main
+        run: |
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase=merges origin main
+          done
+          exit 1
+      - name: Ping IndexNow
+        continue-on-error: true
+        env:
+          SITE_URL: https://www.findhost.app
+        run: node scripts/indexnow.ts "$RUNNER_TEMP/live-sitemap.xml"
+      - name: Answer and close
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in "$RUNNER_TEMP"/answers/*.md; do
+            [ -e "$f" ] || continue
+            n=$(basename "$f" .md)
+            action=$(head -n1 "$f" | tr -d '[:space:]')
+            tail -n +2 "$f" > "$RUNNER_TEMP/body.md"
+            if gh pr view "$n" --json number >/dev/null 2>&1; then kind=pr; else kind=issue; fi
+            if ! gh "$kind" comment "$n" --body-file "$RUNNER_TEMP/body.md"; then
+              echo "::error::could not answer #$n"; failed=1; continue
+            fi
+            if [ "$action" = close ]; then gh "$kind" close "$n" || true; fi
+          done
+          exit "${failed:-0}"

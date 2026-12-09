@@ -57,7 +57,7 @@ export const GET: APIRoute = async ({ props, site }) => {
     hidden
       ? data.criterion
         ? `STUB. This provider was checked and fails listing criterion ${label(data.criterion)}, so it is not part of the register, not counted and not indexed. It will be checked again.`
-        : 'STUB. This provider was checked and not picked for the full list yet, so it is not part of the register, not counted and not indexed. It will be checked again.'
+        : 'STUB. This provider was checked and is not on the full list yet, so it is not part of the register, not counted and not indexed. It will be checked again.'
       : '',
     hidden ? '' : undefined,
     `Source: ${origin}${recordPath(provider)}`,

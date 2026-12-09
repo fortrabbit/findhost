@@ -98,6 +98,10 @@ Five procedures, because each one has a step that used to be forgotten silently.
 
 **The review moved to the published page.** Nobody reads the pull requests, so saying they are read would be a claim this register cannot make. `node scripts/landed.ts` prints what changed on the register and the address of each page, newest last; a session working here opens with that list so the pages get read after they shipped rather than not at all. A correction found that way is an ordinary edit, and `/about/` says this is how it works.
 
+## Intake
+
+`.github/workflows/review-submissions.yml` answers provider issues and outside pull requests every Monday, and on a manual start (MR-527). Its first job runs `.claude/skills/review-submissions/SKILL.md` with Claude Code on a read-only token: a record per submission, listed when all five [criteria](src/pages/criteria.md) pass and a stub naming the failed one otherwise, plus an answer under `.intake/<n>.md`. The commits travel as a git bundle to the second job, which runs `main`'s `scripts/intake-guard.ts` on them (the rules are `src/lib/intake.ts`), then CI, merges, pushes, pings IndexNow and posts the answers. Nobody reads a record before it ships. The guard checks shape, not truth: new files only, the provider's own domain only, a citation for every researched field, none of the register's own judgments. A manual start with `dry_run` stops before the merge and leaves the bundle as an artifact. There are no local runs.
+
 ## Contributions from providers
 
 A pull request from someone who works at the provider may source a field the provider's own pages do not state, on three conditions:

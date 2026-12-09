@@ -3,7 +3,7 @@ import { asideCategoryOf, asideOf, hiddenStatuses } from './fields';
 
 /*
  * Two statuses hide a record, and which two is `hidden: true` in the dictionary
- * rather than a list repeated here. `stub` is one checked and not picked for
+ * rather than a list repeated here. `stub` is one checked and not on
  * the full list yet, to be checked again, naming the criterion it failed where
  * it failed one.
  *

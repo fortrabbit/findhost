@@ -379,7 +379,7 @@ const providerFields = z
      * removal is the power that has to be given up. A provider that dies or
      * leaves scope keeps its page and changes status.
      *
-     * One of these hides the record: `stub`, checked and not picked for the
+     * One of these hides the record: `stub`, checked and not on the
      * full list yet, naming the criterion it failed where it failed one. It keeps a page, so a decision has somewhere to be argued
      * with, and it is not listed, counted or indexed. See lib/providers.ts —
      * the filter lives in one place so no page can forget it.
