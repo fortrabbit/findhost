@@ -211,3 +211,4 @@
 2026-12-08	qoddi	confirmed	Home and pricing read; 8 sources re-dated; currencies and billingTiming not stated on page, left stale
 2026-12-09	pythonanywhere	confirmed	Home, pricing, terms, company details and Wikidata read; 13 sources re-dated; priceTo and exitWithin left stale (top plan $500 not a stated typical ceiling; terms say content deleted 14 days after end, not an exit window)
 2026-12-09	proton-mail	confirmed	Home, business pricing, support, Wikidata and ownership blog read; 5 sources re-dated; pricing page shows prices without a region step, prose claim to check (not edited)
+2026-12-10	porkbun	confirmed	Home, about and docs read; 5 sources re-dated; ownership left stale (about page names no parent company)

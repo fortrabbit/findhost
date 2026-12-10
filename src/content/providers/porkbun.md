@@ -18,15 +18,15 @@ emailHosting: paid-addon
 referringSubnets: { now: 2091, before: 2097 }
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-10
 dnsHosting: included
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://porkbun.com/', checkedAt: 2026-08-12 }
-  - { field: hqCountry, url: 'https://porkbun.com/', checkedAt: 2026-08-12 }
-  - { field: domainRegistration, url: 'https://porkbun.com/', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://porkbun.com/', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://porkbun.com/', checkedAt: 2026-08-12 }
+  - { field: category, url: 'https://porkbun.com/', checkedAt: 2026-12-10 }
+  - { field: hqCountry, url: 'https://porkbun.com/', checkedAt: 2026-12-10 }
+  - { field: domainRegistration, url: 'https://porkbun.com/', checkedAt: 2026-12-10 }
+  - { field: emailHosting, url: 'https://porkbun.com/', checkedAt: 2026-12-10 }
+  - { field: dnsHosting, url: 'https://porkbun.com/', checkedAt: 2026-12-10 }
   - { field: ownership, url: 'https://porkbun.com/about', checkedAt: 2026-08-21 }
 figure:
   emoji: 🐷
