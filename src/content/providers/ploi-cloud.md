@@ -39,6 +39,7 @@ billingPeriods:
   - monthly
 freeTier: trial
 regions:
+  - DE
   - NL
   - GB
   - US
@@ -48,7 +49,7 @@ referringSubnets: null
 status: active
 hqCountry: NL
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-10
 apiAvailable: public
 cliTool: official
 mcpServer: official
@@ -58,20 +59,20 @@ sources:
   - { field: ownership, url: 'https://ploi.cloud', checkedAt: 2026-08-09 }
   - { field: staging, url: 'https://ploi.io/features', checkedAt: 2026-08-12 }
   - { field: collaboration, url: 'https://ploi.io/features', checkedAt: 2026-08-12 }
-  - { field: hqCountry, url: 'https://ploi.cloud', checkedAt: 2026-08-09 }
-  - { field: runsOn, url: 'https://ploi.cloud', checkedAt: 2026-07-31 }
-  - { field: regions, url: 'https://ploi.cloud', checkedAt: 2026-07-31 }
-  - { field: pricingModel, url: 'https://ploi.cloud', checkedAt: 2026-07-31 }
+  - { field: hqCountry, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
+  - { field: runsOn, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
+  - { field: regions, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
+  - { field: pricingModel, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
   - { field: priceFrom, url: 'https://ploi.cloud', checkedAt: 2026-08-02 }
   - { field: priceTo, url: 'https://ploi.cloud/pricing/databases', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://ploi.cloud/pricing/databases', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://ploi.cloud/pricing/calculator', checkedAt: 2026-08-02 }
-  - { field: freeTier, url: 'https://ploi.cloud', checkedAt: 2026-07-31 }
-  - { field: software, url: 'https://ploi.cloud', checkedAt: 2026-07-31 }
-  - { field: managedDatabases, url: 'https://ploi.cloud', checkedAt: 2026-07-31 }
+  - { field: currencies, url: 'https://ploi.cloud/pricing/databases', checkedAt: 2026-12-10 }
+  - { field: billingPeriods, url: 'https://ploi.cloud/pricing/calculator', checkedAt: 2026-12-10 }
+  - { field: freeTier, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
+  - { field: software, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
+  - { field: managedDatabases, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
   - { field: apiAvailable, url: 'https://ploi.cloud', checkedAt: 2026-08-09 }
-  - { field: cliTool, url: 'https://ploi.cloud', checkedAt: 2026-08-09 }
-  - { field: mcpServer, url: 'https://ploi.cloud', checkedAt: 2026-08-09 }
+  - { field: cliTool, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
+  - { field: mcpServer, url: 'https://ploi.cloud', checkedAt: 2026-12-10 }
 figure:
   emoji: ☁️
   color: rgb(190, 124, 45)
