@@ -56,7 +56,7 @@ referringSubnets: { now: 56051, before: 56839 }
 wikidata: Q2099390
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-11
 apiAvailable: public
 cliTool: official
 dnsHosting: included
@@ -64,22 +64,22 @@ emailHosting: included
 staging: included
 collaboration: team
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q2099390', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q2099390', checkedAt: 2026-12-11 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: hqCountry, url: 'https://www.plesk.com/legal/', checkedAt: 2026-08-01 }
-  - { field: dnsHosting, url: 'https://www.plesk.com/features/', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://www.plesk.com/features/', checkedAt: 2026-08-12 }
-  - { field: staging, url: 'https://www.plesk.com/features/', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://www.plesk.com/features/', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://www.plesk.com/legal/', checkedAt: 2026-08-01 }
-  - { field: parent, url: 'https://www.plesk.com/legal/', checkedAt: 2026-08-01 }
-  - { field: urls, url: 'https://www.plesk.com/legal/', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-08-02 }
-  - { field: apiAvailable, url: 'https://docs.plesk.com/', checkedAt: 2026-08-09 }
+  - { field: hqCountry, url: 'https://www.plesk.com/legal/', checkedAt: 2026-12-11 }
+  - { field: dnsHosting, url: 'https://www.plesk.com/features/', checkedAt: 2026-12-11 }
+  - { field: emailHosting, url: 'https://www.plesk.com/features/', checkedAt: 2026-12-11 }
+  - { field: staging, url: 'https://www.plesk.com/features/', checkedAt: 2026-12-11 }
+  - { field: collaboration, url: 'https://www.plesk.com/features/', checkedAt: 2026-12-11 }
+  - { field: ownership, url: 'https://www.plesk.com/legal/', checkedAt: 2026-12-11 }
+  - { field: parent, url: 'https://www.plesk.com/legal/', checkedAt: 2026-12-11 }
+  - { field: urls, url: 'https://www.plesk.com/legal/', checkedAt: 2026-12-11 }
+  - { field: priceFrom, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-12-11 }
+  - { field: priceTo, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-12-11 }
+  - { field: currencies, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-12-11 }
+  - { field: billingPeriods, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-12-11 }
+  - { field: billingTiming, url: 'https://www.plesk.com/pricing/', checkedAt: 2026-12-11 }
+  - { field: apiAvailable, url: 'https://docs.plesk.com/', checkedAt: 2026-12-11 }
   - { field: cliTool, url: 'https://docs.plesk.com/', checkedAt: 2026-08-09 }
 figure:
   emoji: 🪟
