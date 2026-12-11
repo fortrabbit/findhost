@@ -21,23 +21,23 @@ runsOn:
   - aws
   - gcp
 pricingModel: per-resource
-priceFrom: md
+priceFrom: sm
 freeTier: none
 currencies:
   - USD
 referringSubnets: { now: 1553, before: 1553 }
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-11
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://planetscale.com/pricing', checkedAt: 2026-08-12 }
-  - { field: managedDatabases, url: 'https://planetscale.com/pricing', checkedAt: 2026-08-12 }
-  - { field: pricingModel, url: 'https://planetscale.com/pricing', checkedAt: 2026-08-12 }
-  - { field: priceFrom, url: 'https://planetscale.com/pricing', checkedAt: 2026-08-12 }
-  - { field: freeTier, url: 'https://planetscale.com/pricing', checkedAt: 2026-08-12 }
-  - { field: runsOn, url: 'https://planetscale.com/pricing', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://planetscale.com/blog/ga', checkedAt: 2026-08-21 }
+  - { field: category, url: 'https://planetscale.com/pricing', checkedAt: 2026-12-11 }
+  - { field: managedDatabases, url: 'https://planetscale.com/pricing', checkedAt: 2026-12-11 }
+  - { field: pricingModel, url: 'https://planetscale.com/pricing', checkedAt: 2026-12-11 }
+  - { field: priceFrom, url: 'https://planetscale.com/pricing', checkedAt: 2026-12-11 }
+  - { field: freeTier, url: 'https://planetscale.com/pricing', checkedAt: 2026-12-11 }
+  - { field: runsOn, url: 'https://planetscale.com/pricing', checkedAt: 2026-12-11 }
+  - { field: ownership, url: 'https://planetscale.com/blog/ga', checkedAt: 2026-12-11 }
 figure:
   emoji: 🪐
   color: rgb(38, 58, 96)
