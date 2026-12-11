@@ -54,23 +54,23 @@ domainRegistration: included
 dnsHosting: included
 emailHosting: included
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-11
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: entryPrice, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-01 }
-  - { field: domainRegistration, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-12 }
+  - { field: entryPrice, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-12-11 }
+  - { field: domainRegistration, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-12-11 }
   - { field: dnsHosting, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-12 }
-  - { field: priceFrom, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-02 }
+  - { field: emailHosting, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-12-11 }
+  - { field: priceFrom, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-12-11 }
+  - { field: priceTo, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-12-11 }
+  - { field: currencies, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-12-11 }
   - { field: billingPeriods, url: 'https://www.papaki.com/oroi-xrisis/', checkedAt: 2026-08-02 }
   - { field: billingTiming, url: 'https://www.papaki.com/oroi-xrisis/', checkedAt: 2026-08-02 }
   - { field: exitWithin, url: 'https://www.papaki.com/oroi-xrisis/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-08-01 }
-  - { field: founded, url: 'https://www.papaki.com/en/about-us/', checkedAt: 2026-08-01 }
-  - { field: ownership, url: 'https://www.papaki.com/en/about-us/', checkedAt: 2026-08-01 }
-  - { field: parent, url: 'https://www.papaki.com/en/about-us/', checkedAt: 2026-08-01 }
+  - { field: pricingModel, url: 'https://www.papaki.com/en/web-hosting/', checkedAt: 2026-12-11 }
+  - { field: founded, url: 'https://www.papaki.com/en/about-us/', checkedAt: 2026-12-11 }
+  - { field: ownership, url: 'https://www.papaki.com/en/about-us/', checkedAt: 2026-12-11 }
+  - { field: parent, url: 'https://www.papaki.com/en/about-us/', checkedAt: 2026-12-11 }
 figure:
   emoji: 🦆
   color: rgb(97, 157, 77)
