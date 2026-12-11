@@ -213,3 +213,4 @@
 2026-12-09	proton-mail	confirmed	Home, business pricing, support, Wikidata and ownership blog read; 5 sources re-dated; pricing page shows prices without a region step, prose claim to check (not edited)
 2026-12-10	porkbun	confirmed	Home, about and docs read; 5 sources re-dated; ownership left stale (about page names no parent company)
 2026-12-10	ploi-cloud	confirmed	Home, both pricing pages and ploi.io features read; regions gains DE (Frankfurt); 11 sources re-dated; ownership, apiAvailable, staging, collaboration left stale (ploi.io describes the server panel); priceFrom and priceTo left stale
+2026-12-11	planetscale	confirmed	home, pricing, docs and GA post read; priceFrom md to sm on the $5 Postgres tier; prose 'entry price is not a small-project price' now reads against it, left for a person
