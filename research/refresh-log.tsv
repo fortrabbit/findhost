@@ -216,3 +216,4 @@
 2026-12-11	plesk	confirmed	home, legal, pricing, features, docs and Wikidata read; 16 sources re-dated; cliTool left stale (docs no longer mention a CLI)
 2026-12-11	planetscale	confirmed	home, pricing, docs and GA post read; priceFrom md to sm on the $5 Postgres tier; prose 'entry price is not a small-project price' now reads against it, left for a person
 2026-12-11	papaki	confirmed	home, hosting, terms and about pages read; 13 sources re-dated; dnsHosting left stale (hosting page no longer mentions DNS); billingPeriods, billingTiming, exitWithin unconfirmed by the terms page
+2026-12-12	pantheon	confirmed	home, docs, release notes, support, legal, status and Wikidata read; 12 sources re-dated; ownership, sshAccess, managedDatabases, useCases and supportChannels left stale (pages read name no investor, no jailed SSH, no database, no e-commerce, no email)
