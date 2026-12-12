@@ -60,7 +60,7 @@ supportHours: 24-7
 referringSubnets: { now: 802, before: 797 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-12
 apiAvailable: public
 dnsHosting: included
 emailHosting: included
@@ -69,20 +69,20 @@ mcpServer: official
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: hqCountry, url: 'https://www.opalstack.com/', checkedAt: 2026-08-09 }
-  - { field: entryPrice, url: 'https://www.opalstack.com/', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://www.opalstack.com/', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://www.opalstack.com/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.opalstack.com/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://www.opalstack.com/', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://www.opalstack.com/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://www.opalstack.com/', checkedAt: 2026-08-01 }
-  - { field: supportHours, url: 'https://www.opalstack.com/', checkedAt: 2026-08-01 }
-  - { field: supportChannels, url: 'https://www.opalstack.com/', checkedAt: 2026-08-01 }
-  - { field: apiAvailable, url: 'https://www.opalstack.com', checkedAt: 2026-08-09 }
+  - { field: entryPrice, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: priceFrom, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: priceTo, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: currencies, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: billingPeriods, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: billingTiming, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: pricingModel, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: supportHours, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: supportChannels, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: apiAvailable, url: 'https://www.opalstack.com', checkedAt: 2026-12-12 }
   - { field: cliTool, url: 'https://www.opalstack.com', checkedAt: 2026-08-09 }
-  - { field: mcpServer, url: 'https://www.opalstack.com', checkedAt: 2026-08-09 }
-  - { field: dnsHosting, url: 'https://www.opalstack.com/', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://www.opalstack.com/', checkedAt: 2026-08-12 }
+  - { field: mcpServer, url: 'https://www.opalstack.com', checkedAt: 2026-12-12 }
+  - { field: dnsHosting, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
+  - { field: emailHosting, url: 'https://www.opalstack.com/', checkedAt: 2026-12-12 }
 figure:
   emoji: 💠
   color: rgb(81, 137, 163)
