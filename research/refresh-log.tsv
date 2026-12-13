@@ -220,3 +220,4 @@
 2026-12-12	opalstack	confirmed	home read (pricing, plans, support, DNS, email and API in one page); 13 sources re-dated; hqCountry and cliTool left stale (no US address on the home page; the CLI it names is Ghost's)
 2026-12-13	genezio	confirmed	Home read; still an AI visibility platform, no status change announced; nothing to compare, the only source is script-owned
 2026-12-13	fastly	confirmed	Home read; still sells Compute, no status change announced; nothing to compare, the only source is script-owned
+2026-12-13	anynines	unreadable	home answers 200 with a maintenance page (Site is offline, Cloudflare challenge script), not the provider page
