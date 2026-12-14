@@ -223,3 +223,4 @@
 2026-12-13	anynines	unreadable	home answers 200 with a maintenance page (Site is offline, Cloudflare challenge script), not the provider page
 2026-12-14	northflank	confirmed	Pricing, docs and home read; plan prices in the visible text not re-read, entry and ceiling dates left alone
 2026-12-14	nhost	confirmed	Pricing, about and funding post read; hqCountry source no longer names a country, left as it was
+2026-12-14	contabo	unreadable	every contabo.com page answers a Cloudflare security check (403), not the provider page
