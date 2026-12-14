@@ -43,20 +43,20 @@ cdnIncluded: included
 domainRegistration: paid-addon
 collaboration: team
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-14
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: hqCountry, url: 'https://nhost.io/about', checkedAt: 2026-08-09 }
-  - { field: entryPrice, url: 'https://nhost.io/pricing', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://nhost.io/pricing', checkedAt: 2026-08-02 }
+  - { field: entryPrice, url: 'https://nhost.io/pricing', checkedAt: 2026-12-14 }
+  - { field: priceFrom, url: 'https://nhost.io/pricing', checkedAt: 2026-12-14 }
   - { field: priceTo, url: 'https://nhost.io/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://nhost.io/pricing', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://nhost.io/pricing', checkedAt: 2026-08-01 }
-  - { field: freeTier, url: 'https://nhost.io/pricing', checkedAt: 2026-08-01 }
+  - { field: billingPeriods, url: 'https://nhost.io/pricing', checkedAt: 2026-12-14 }
+  - { field: pricingModel, url: 'https://nhost.io/pricing', checkedAt: 2026-12-14 }
+  - { field: freeTier, url: 'https://nhost.io/pricing', checkedAt: 2026-12-14 }
   - { field: cdnIncluded, url: 'https://nhost.io/pricing', checkedAt: 2026-08-12 }
   - { field: domainRegistration, url: 'https://nhost.io/pricing', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://nhost.io/pricing', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://nhost.io/blog/nhost-raises-3m-dollar-in-seed-funding', checkedAt: 2026-08-21 }
+  - { field: collaboration, url: 'https://nhost.io/pricing', checkedAt: 2026-12-14 }
+  - { field: ownership, url: 'https://nhost.io/blog/nhost-raises-3m-dollar-in-seed-funding', checkedAt: 2026-12-14 }
 figure:
   emoji: 🧊
   color: rgb(73, 111, 151)
