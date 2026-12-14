@@ -221,3 +221,4 @@
 2026-12-13	genezio	confirmed	Home read; still an AI visibility platform, no status change announced; nothing to compare, the only source is script-owned
 2026-12-13	fastly	confirmed	Home read; still sells Compute, no status change announced; nothing to compare, the only source is script-owned
 2026-12-13	anynines	unreadable	home answers 200 with a maintenance page (Site is offline, Cloudflare challenge script), not the provider page
+2026-12-14	northflank	confirmed	Pricing, docs and home read; plan prices in the visible text not re-read, entry and ceiling dates left alone

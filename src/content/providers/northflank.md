@@ -65,21 +65,21 @@ status: active
 staging: included
 collaboration: team
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-14
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: entryPrice, url: 'https://northflank.com/pricing', checkedAt: 2026-08-01 }
   - { field: priceFrom, url: 'https://northflank.com/pricing', checkedAt: 2026-08-02 }
   - { field: priceTo, url: 'https://northflank.com/pricing', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://northflank.com/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://northflank.com/pricing', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://northflank.com/pricing', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://northflank.com/pricing', checkedAt: 2026-08-01 }
-  - { field: freeTier, url: 'https://northflank.com/pricing', checkedAt: 2026-08-01 }
-  - { field: regions, url: 'https://northflank.com/docs/v1/application/getting-started/create-a-project', checkedAt: 2026-08-01 }
-  - { field: infraContract, url: 'https://northflank.com/pricing', checkedAt: 2026-08-01 }
-  - { field: staging, url: 'https://northflank.com', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://northflank.com/docs', checkedAt: 2026-08-12 }
+  - { field: currencies, url: 'https://northflank.com/pricing', checkedAt: 2026-12-14 }
+  - { field: billingPeriods, url: 'https://northflank.com/pricing', checkedAt: 2026-12-14 }
+  - { field: billingTiming, url: 'https://northflank.com/pricing', checkedAt: 2026-12-14 }
+  - { field: pricingModel, url: 'https://northflank.com/pricing', checkedAt: 2026-12-14 }
+  - { field: freeTier, url: 'https://northflank.com/pricing', checkedAt: 2026-12-14 }
+  - { field: regions, url: 'https://northflank.com/docs/v1/application/getting-started/create-a-project', checkedAt: 2026-12-14 }
+  - { field: infraContract, url: 'https://northflank.com/pricing', checkedAt: 2026-12-14 }
+  - { field: staging, url: 'https://northflank.com', checkedAt: 2026-12-14 }
+  - { field: collaboration, url: 'https://northflank.com/docs', checkedAt: 2026-12-14 }
 figure:
   emoji: 🧱
   color: rgb(77, 97, 157)
