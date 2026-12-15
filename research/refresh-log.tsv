@@ -225,3 +225,4 @@
 2026-12-14	nhost	confirmed	Pricing, about and funding post read; hqCountry source no longer names a country, left as it was
 2026-12-14	contabo	unreadable	every contabo.com page answers a Cloudflare security check (403), not the provider page
 2026-12-15	neubox	confirmed	Home and hosting pages read; founded, currencies, regions, domain and DNS still stated, dates moved, no value changed
+2026-12-15	netlify	confirmed	Pricing, about, changelog, billing FAQ, CLI guide, functions config and terms read; two billing and functions source URLs repointed after same-domain redirects; hqCountry source no longer names a country, left as it was
