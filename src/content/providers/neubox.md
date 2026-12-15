@@ -30,16 +30,16 @@ audience:
 referringSubnets: { now: 773, before: 773 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-15
 domainRegistration: included
 dnsHosting: included
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: founded, url: 'https://www.neubox.com', checkedAt: 2026-07-31 }
-  - { field: currencies, url: 'https://www.neubox.com', checkedAt: 2026-07-31 }
-  - { field: regions, url: 'https://www.neubox.com', checkedAt: 2026-07-31 }
-  - { field: domainRegistration, url: 'https://www.neubox.com/hosting', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://www.neubox.com/hosting', checkedAt: 2026-08-12 }
+  - { field: founded, url: 'https://www.neubox.com', checkedAt: 2026-12-15 }
+  - { field: currencies, url: 'https://www.neubox.com', checkedAt: 2026-12-15 }
+  - { field: regions, url: 'https://www.neubox.com', checkedAt: 2026-12-15 }
+  - { field: domainRegistration, url: 'https://www.neubox.com/hosting', checkedAt: 2026-12-15 }
+  - { field: dnsHosting, url: 'https://www.neubox.com/hosting', checkedAt: 2026-12-15 }
 figure:
   emoji: 🇲🇽
   color: rgb(200, 110, 70)
