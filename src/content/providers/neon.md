@@ -22,15 +22,15 @@ referringSubnets: { now: 1894, before: 1886 }
 status: active
 aiSignup: true
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-16
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://neon.com/pricing', checkedAt: 2026-08-12 }
-  - { field: managedDatabases, url: 'https://neon.com/pricing', checkedAt: 2026-08-12 }
-  - { field: pricingModel, url: 'https://neon.com/pricing', checkedAt: 2026-08-12 }
-  - { field: freeTier, url: 'https://neon.com/pricing', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://neon.com', checkedAt: 2026-08-12 }
-  - { field: aiSignup, url: 'https://neon.com/docs/reference/claimable-postgres', checkedAt: 2026-12-09 }
+  - { field: category, url: 'https://neon.com/pricing', checkedAt: 2026-12-16 }
+  - { field: managedDatabases, url: 'https://neon.com/pricing', checkedAt: 2026-12-16 }
+  - { field: pricingModel, url: 'https://neon.com/pricing', checkedAt: 2026-12-16 }
+  - { field: freeTier, url: 'https://neon.com/pricing', checkedAt: 2026-12-16 }
+  - { field: ownership, url: 'https://neon.com', checkedAt: 2026-12-16 }
+  - { field: aiSignup, url: 'https://neon.com/docs/reference/claimable-neon', checkedAt: 2026-12-16 }
 figure:
   emoji: 🟩
   color: rgb(30, 90, 60)
