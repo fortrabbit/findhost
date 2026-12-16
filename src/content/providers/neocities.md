@@ -44,22 +44,22 @@ referringSubnets: { now: 10764, before: 10754 }
 wikidata: Q17071099
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-16
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q17071099', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q17071099', checkedAt: 2026-12-16 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://neocities.org', checkedAt: 2026-08-12 }
+  - { field: category, url: 'https://neocities.org', checkedAt: 2026-12-16 }
   - { field: hqCountry, url: 'https://neocities.org', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://neocities.org', checkedAt: 2026-08-12 }
-  - { field: founded, url: 'https://neocities.org', checkedAt: 2026-08-12 }
-  - { field: runtimes, url: 'https://neocities.org', checkedAt: 2026-08-12 }
-  - { field: deployMethods, url: 'https://neocities.org', checkedAt: 2026-08-12 }
-  - { field: testDomain, url: 'https://neocities.org', checkedAt: 2026-08-12 }
+  - { field: ownership, url: 'https://neocities.org', checkedAt: 2026-12-16 }
+  - { field: founded, url: 'https://neocities.org', checkedAt: 2026-12-16 }
+  - { field: runtimes, url: 'https://neocities.org', checkedAt: 2026-12-16 }
+  - { field: deployMethods, url: 'https://neocities.org', checkedAt: 2026-12-16 }
+  - { field: testDomain, url: 'https://neocities.org', checkedAt: 2026-12-16 }
   - { field: domainRegistration, url: 'https://neocities.org', checkedAt: 2026-08-12 }
-  - { field: freeTier, url: 'https://neocities.org', checkedAt: 2026-08-12 }
-  - { field: entryPrice, url: 'https://neocities.org/supporter', checkedAt: 2026-08-12 }
-  - { field: billingPeriods, url: 'https://neocities.org/supporter', checkedAt: 2026-08-12 }
-  - { field: audience, url: 'https://neocities.org', checkedAt: 2026-08-12 }
+  - { field: freeTier, url: 'https://neocities.org', checkedAt: 2026-12-16 }
+  - { field: entryPrice, url: 'https://neocities.org/supporter', checkedAt: 2026-12-16 }
+  - { field: billingPeriods, url: 'https://neocities.org/supporter', checkedAt: 2026-12-16 }
+  - { field: audience, url: 'https://neocities.org', checkedAt: 2026-12-16 }
   - { field: useCases, url: 'https://neocities.org', checkedAt: 2026-08-12 }
 figure:
   emoji: 💜
