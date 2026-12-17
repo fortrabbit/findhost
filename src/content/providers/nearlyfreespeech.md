@@ -56,21 +56,21 @@ status: active
 addedAt: 2026-08-12
 checkedAt: 2026-08-12
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q85846766', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q85846766', checkedAt: 2026-12-17 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://nearlyfreespeech.net', checkedAt: 2026-08-12 }
+  - { field: category, url: 'https://nearlyfreespeech.net', checkedAt: 2026-12-17 }
   - { field: hqCountry, url: 'https://nearlyfreespeech.net/about', checkedAt: 2026-08-12 }
   - { field: founded, url: 'https://nearlyfreespeech.net/about', checkedAt: 2026-08-12 }
   - { field: runtimes, url: 'https://nearlyfreespeech.net/help/programming', checkedAt: 2026-08-12 }
   - { field: software, url: 'https://nearlyfreespeech.net/help/programming', checkedAt: 2026-08-12 }
-  - { field: deployMethods, url: 'https://nearlyfreespeech.net', checkedAt: 2026-08-12 }
+  - { field: deployMethods, url: 'https://nearlyfreespeech.net', checkedAt: 2026-12-17 }
   - { field: sshAccess, url: 'https://nearlyfreespeech.net/help/programming', checkedAt: 2026-08-12 }
   - { field: managedDatabases, url: 'https://nearlyfreespeech.net/help/programming', checkedAt: 2026-08-12 }
   - { field: supportChannels, url: 'https://nearlyfreespeech.net/support', checkedAt: 2026-08-12 }
-  - { field: audience, url: 'https://nearlyfreespeech.net', checkedAt: 2026-08-12 }
-  - { field: useCases, url: 'https://nearlyfreespeech.net', checkedAt: 2026-08-12 }
+  - { field: audience, url: 'https://nearlyfreespeech.net', checkedAt: 2026-12-17 }
+  - { field: useCases, url: 'https://nearlyfreespeech.net', checkedAt: 2026-12-17 }
   - { field: pricingModel, url: 'https://nearlyfreespeech.net/about', checkedAt: 2026-08-12 }
-  - { field: billingTiming, url: 'https://nearlyfreespeech.net', checkedAt: 2026-08-12 }
+  - { field: billingTiming, url: 'https://nearlyfreespeech.net', checkedAt: 2026-12-17 }
   - { field: domainRegistration, url: 'https://www.nearlyfreespeech.net/services/hosting', checkedAt: 2026-08-12 }
   - { field: dnsHosting, url: 'https://www.nearlyfreespeech.net/services/hosting', checkedAt: 2026-08-12 }
   - { field: emailHosting, url: 'https://www.nearlyfreespeech.net/services/hosting', checkedAt: 2026-08-12 }
