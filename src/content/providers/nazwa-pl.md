@@ -56,19 +56,19 @@ status: active
 addedAt: 2026-08-12
 checkedAt: 2026-08-12
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q60856275', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q60856275', checkedAt: 2026-12-17 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: hqCountry, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
+  - { field: ownership, url: 'https://www.nazwa.pl', checkedAt: 2026-12-17 }
   - { field: runtimes, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
-  - { field: software, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
-  - { field: managedDatabases, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
-  - { field: category, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
+  - { field: software, url: 'https://www.nazwa.pl', checkedAt: 2026-12-17 }
+  - { field: managedDatabases, url: 'https://www.nazwa.pl', checkedAt: 2026-12-17 }
+  - { field: category, url: 'https://www.nazwa.pl', checkedAt: 2026-12-17 }
   - { field: pricingModel, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
   - { field: currencies, url: 'https://www.nazwa.pl/cennik', checkedAt: 2026-08-12 }
   - { field: billingPeriods, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
-  - { field: domainRegistration, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://www.nazwa.pl', checkedAt: 2026-08-12 }
+  - { field: domainRegistration, url: 'https://www.nazwa.pl', checkedAt: 2026-12-17 }
+  - { field: emailHosting, url: 'https://www.nazwa.pl', checkedAt: 2026-12-17 }
 figure:
   emoji: 🇵🇱
   color: rgb(193, 101, 92)

@@ -228,3 +228,4 @@
 2026-12-15	netlify	confirmed	Pricing, about, changelog, billing FAQ, CLI guide, functions config and terms read; two billing and functions source URLs repointed after same-domain redirects; hqCountry source no longer names a country, left as it was
 2026-12-16	neon	confirmed	All pages read; source URL for aiSignup followed to claimable-neon
 2026-12-16	neocities	confirmed	Home, Supporter and Wikidata read; founded, ownership, plans and prices re-dated; domain fields and hqCountry not stated on cited pages, left as they were
+2026-12-17	nazwa-pl	confirmed	Home and Wikidata read; seven sources re-dated; cennik prices load by script so currencies left; home does not state node, billing periods, headquarters or fixed-tier pricing, left stale
