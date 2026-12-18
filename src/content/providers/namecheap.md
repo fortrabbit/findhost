@@ -20,18 +20,18 @@ referringSubnets: { now: 63156, before: 61673 }
 wikidata: Q6544704
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-18
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q6544704', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q6544704', checkedAt: 2026-12-18 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: docs, url: 'https://www.namecheap.com/support/knowledgebase/', checkedAt: 2026-08-12 }
+  - { field: docs, url: 'https://www.namecheap.com/support/knowledgebase/', checkedAt: 2026-12-18 }
   - {
       field: ownership,
       url: 'https://domainnamewire.com/2025/09/12/private-equity-firm-is-buying-namecheap-in-deal-that-values-company-at-1-5-billion/',
-      checkedAt: 2026-08-21,
+      checkedAt: 2026-12-18,
     }
-  - { field: paymentMethods, url: 'https://www.namecheap.com/support/knowledgebase/article.aspx/35/7/what-payment-methods-do-you-accept-for-domain-registrations/', checkedAt: 2026-08-29 }
-  - { field: parent, url: 'https://domainnamewire.com/2025/09/12/private-equity-firm-is-buying-namecheap-in-deal-that-values-company-at-1-5-billion/', checkedAt: 2026-08-29 }
+  - { field: paymentMethods, url: 'https://www.namecheap.com/support/knowledgebase/article.aspx/35/7/what-payment-methods-do-you-accept-for-domain-registrations/', checkedAt: 2026-12-18 }
+  - { field: parent, url: 'https://domainnamewire.com/2025/09/12/private-equity-firm-is-buying-namecheap-in-deal-that-values-company-at-1-5-billion/', checkedAt: 2026-12-18 }
 figure:
   emoji: 🔑
   color: rgb(58, 114, 172)
