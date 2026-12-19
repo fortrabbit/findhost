@@ -232,3 +232,4 @@
 2026-12-17	nazwa-pl	confirmed	Home and Wikidata read; seven sources re-dated; cennik prices load by script so currencies left; home does not state node, billing periods, headquarters or fixed-tier pricing, left stale
 2026-12-18	namecheap	confirmed	Knowledge base and payment article read, home behind a Cloudflare challenge; wikidata, ownership, parent, docs and paymentMethods re-dated, values unchanged
 2026-12-18	mydevil	confirmed	Home and terms read; ownership, regions, hqCountry, currencies, billing, pricing model and email re-dated; priceFrom and priceTo left stale as the page quotes PLN, not the USD bands
+2026-12-19	lovable	confirmed	Docs, blog and Wikidata read; home 403 challenge and pricing an unrendered shell, so pricingModel and freeTier left stale
