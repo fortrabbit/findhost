@@ -45,7 +45,7 @@ billingPeriods:
   - multi-year
 exitWithin: over-a-year
 freeTier: none
-contractMinimum: multi-year
+contractMinimum: monthly
 regions:
   - IN
   - US
@@ -61,20 +61,20 @@ referringSubnets: { now: 787, before: 790 }
 wikidata: Q140031833
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-19
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q140031833', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q140031833', checkedAt: 2026-12-19 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: regions, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-01 }
-  - { field: entryPrice, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-02 }
-  - { field: contractMinimum, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-01 }
-  - { field: pricingModel, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-01 }
-  - { field: supportHours, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-01 }
-  - { field: supportChannels, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-08-01 }
+  - { field: regions, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: entryPrice, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: priceFrom, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: priceTo, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: currencies, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: billingPeriods, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: contractMinimum, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: pricingModel, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: supportHours, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
+  - { field: supportChannels, url: 'https://www.milesweb.in/hosting/web-hosting', checkedAt: 2026-12-19 }
 figure:
   emoji: 🪷
   color: rgb(152, 93, 63)
