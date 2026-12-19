@@ -26,12 +26,12 @@ addedAt: 2026-07-31
 checkedAt: 2026-08-12
 collaboration: team
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q135998012', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q135998012', checkedAt: 2026-12-19 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: pricingModel, url: 'https://lovable.dev/pricing', checkedAt: 2026-08-01 }
   - { field: freeTier, url: 'https://lovable.dev/pricing', checkedAt: 2026-08-01 }
-  - { field: collaboration, url: 'https://docs.lovable.dev', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://lovable.dev/blog/series-b', checkedAt: 2026-08-21 }
+  - { field: collaboration, url: 'https://docs.lovable.dev', checkedAt: 2026-12-19 }
+  - { field: ownership, url: 'https://lovable.dev/blog/series-b', checkedAt: 2026-12-19 }
 figure:
   emoji: 🔒
   color: rgb(157, 77, 77)
