@@ -234,3 +234,4 @@
 2026-12-18	mydevil	confirmed	Home and terms read; ownership, regions, hqCountry, currencies, billing, pricing model and email re-dated; priceFrom and priceTo left stale as the page quotes PLN, not the USD bands
 2026-12-19	milesweb	confirmed	Home and pricing page read, Wikidata read; contractMinimum multi-year → monthly on a one-month term billed monthly with cancel anytime; the other sourced fields re-dated
 2026-12-19	lovable	confirmed	Docs, blog and Wikidata read; home 403 challenge and pricing an unrendered shell, so pricingModel and freeTier left stale
+2026-12-20	bearstech	confirmed	Home read, still no price on it; no sources to compare
