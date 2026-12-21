@@ -48,12 +48,13 @@ regions:
   - JP
 contractMinimum: annual
 supportChannels:
+  - email
   - chat
   - phone
 referringSubnets: { now: 4124, before: 4131 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-21
 apiAvailable: public
 mcpServer: official
 domainRegistration: included
@@ -62,19 +63,19 @@ emailHosting: included
 cdnIncluded: included
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: regions, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-01 }
-  - { field: entryPrice, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-02 }
+  - { field: regions, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
+  - { field: entryPrice, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
+  - { field: priceFrom, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
+  - { field: priceTo, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
+  - { field: currencies, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
   - { field: billingPeriods, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-01 }
-  - { field: supportChannels, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-01 }
-  - { field: apiAvailable, url: 'https://lolipop.jp', checkedAt: 2026-08-09 }
-  - { field: mcpServer, url: 'https://lolipop.jp', checkedAt: 2026-08-09 }
-  - { field: domainRegistration, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-12 }
+  - { field: pricingModel, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
+  - { field: supportChannels, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
+  - { field: apiAvailable, url: 'https://lolipop.jp', checkedAt: 2026-12-21 }
+  - { field: mcpServer, url: 'https://lolipop.jp', checkedAt: 2026-12-21 }
+  - { field: domainRegistration, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
   - { field: dnsHosting, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-08-12 }
+  - { field: emailHosting, url: 'https://lolipop.jp/pricing/', checkedAt: 2026-12-21 }
   - { field: cdnIncluded, url: 'https://lolipop.jp', checkedAt: 2026-08-12 }
 figure:
   emoji: 🍭
