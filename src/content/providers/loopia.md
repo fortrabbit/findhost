@@ -43,39 +43,41 @@ currencies:
   - SEK
 billingPeriods:
   - monthly
+  - quarterly
   - yearly
 freeTier: none
 energyClaim: annual-matched
 supportChannels:
   - email
   - chat
+  - phone
 supportHours: business-hours
 apiAvailable: public
 referringSubnets: { now: 6406, before: 6386 }
 wikidata: Q10569256
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-21
 domainRegistration: paid-addon
 dnsHosting: included
 emailHosting: included
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q10569256', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q10569256', checkedAt: 2026-12-21 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: greenWebId, url: 'https://app.greenweb.org/directory/#1010', checkedAt: 2026-08-10 }
-  - { field: entryPrice, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-01 }
-  - { field: supportHours, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-01 }
-  - { field: supportChannels, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-08-01 }
+  - { field: entryPrice, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-12-21 }
+  - { field: priceFrom, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-12-21 }
+  - { field: priceTo, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-12-21 }
+  - { field: currencies, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-12-21 }
+  - { field: billingPeriods, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-12-21 }
+  - { field: pricingModel, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-12-21 }
+  - { field: supportHours, url: 'https://www.loopia.se/webbhotell/priser/', checkedAt: 2026-12-21 }
+  - { field: supportChannels, url: 'https://www.loopia.se/support/', checkedAt: 2026-12-21 }
   - { field: energyClaim, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-01 }
-  - { field: founded, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-01 }
-  - { field: hqCountry, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-01 }
-  - { field: parent, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-01 }
-  - { field: ownership, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-01 }
+  - { field: founded, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-12-21 }
+  - { field: hqCountry, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-12-21 }
+  - { field: parent, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-12-21 }
+  - { field: ownership, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-12-21 }
   - { field: domainRegistration, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-12 }
   - { field: dnsHosting, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-12 }
   - { field: emailHosting, url: 'https://www.loopia.se/om-loopia/', checkedAt: 2026-08-12 }
