@@ -31,7 +31,7 @@ sshAccess: root
 managedDatabases:
   - postgres
 pricingModel: hourly
-priceFrom: lg
+priceFrom: md
 priceTo: 2xl
 currencies:
   - USD
@@ -62,18 +62,18 @@ iacSupport:
 referringSubnets: { now: 438, before: 425 }
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-22
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: regions, url: 'https://www.latitude.sh/locations', checkedAt: 2026-08-01 }
-  - { field: pricingModel, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-08-01 }
-  - { field: freeTier, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-08-02 }
+  - { field: regions, url: 'https://www.latitude.sh/locations', checkedAt: 2026-12-22 }
+  - { field: pricingModel, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-12-22 }
+  - { field: freeTier, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-12-22 }
+  - { field: priceFrom, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-12-22 }
   - { field: priceTo, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-08-02 }
+  - { field: currencies, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-12-22 }
+  - { field: billingPeriods, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-12-22 }
   - { field: billingTiming, url: 'https://www.latitude.sh/pricing', checkedAt: 2026-08-02 }
-  - { field: ownership, url: 'https://www.megaport.com/blog/megaport-and-latitude-bringing-compute-and-connectivity-together/', checkedAt: 2026-08-21 }
+  - { field: ownership, url: 'https://www.megaport.com/blog/megaport-and-latitude-bringing-compute-and-connectivity-together/', checkedAt: 2026-12-22 }
 figure:
   emoji: 🛰️
   color: rgb(77, 104, 157)
