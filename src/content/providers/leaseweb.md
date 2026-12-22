@@ -20,12 +20,12 @@ status: active
 addedAt: 2026-08-12
 checkedAt: 2026-08-12
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q501956', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q501956', checkedAt: 2026-12-22 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: category, url: 'https://www.leaseweb.com', checkedAt: 2026-08-12 }
   - { field: infraContract, url: 'https://www.leaseweb.com', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://ocom.com/brands/', checkedAt: 2026-08-21 }
-  - { field: gpuCapacity, url: 'https://blog.leaseweb.com/2026/09/09/epyc-gpu-dedicated-servers/', checkedAt: 2026-09-24 }
+  - { field: ownership, url: 'https://ocom.com/brands/', checkedAt: 2026-12-22 }
+  - { field: gpuCapacity, url: 'https://blog.leaseweb.com/2026/09/09/epyc-gpu-dedicated-servers/', checkedAt: 2026-12-22 }
 figure:
   emoji: 🔩
   color: rgb(40, 100, 170)
