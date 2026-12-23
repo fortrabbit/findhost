@@ -53,34 +53,34 @@ testDomain: included
 staging: included
 collaboration: team
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-23
 apiAvailable: public
 sources:
   - { field: hqCountry, url: 'https://laravel.com/forge', checkedAt: 2026-08-09 }
-  - { field: entryPrice, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-08-01 }
-  - { field: infraContract, url: 'https://laravel.com/forge', checkedAt: 2026-07-31 }
-  - { field: whoManagesOs, url: 'https://laravel.com/forge', checkedAt: 2026-07-31 }
-  - { field: sshAccess, url: 'https://laravel.com/forge', checkedAt: 2026-07-31 }
-  - { field: runtimes, url: 'https://laravel.com/forge', checkedAt: 2026-07-31 }
-  - { field: deployMethods, url: 'https://laravel.com/forge', checkedAt: 2026-07-31 }
-  - { field: managedDatabases, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-07-31 }
-  - { field: pricingModel, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-07-31 }
-  - { field: priceFrom, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-08-02 }
+  - { field: entryPrice, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: infraContract, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: whoManagesOs, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: sshAccess, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: runtimes, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: deployMethods, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: managedDatabases, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: pricingModel, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: priceFrom, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: priceTo, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: currencies, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: billingPeriods, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
   - { field: billingTiming, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-08-02 }
-  - { field: freeTier, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-07-31 }
-  - { field: contractMinimum, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-07-31 }
-  - { field: supportTiering, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-07-31 }
-  - { field: supportHours, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-07-31 }
-  - { field: software, url: 'https://laravel.com/forge', checkedAt: 2026-07-31 }
-  - { field: audience, url: 'https://laravel.com/forge', checkedAt: 2026-07-31 }
-  - { field: apiAvailable, url: 'https://laravel.com/forge/docs', checkedAt: 2026-08-09 }
-  - { field: testDomain, url: 'https://laravel.com/forge', checkedAt: 2026-08-12 }
-  - { field: staging, url: 'https://laravel.com/forge', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://laravel.com/forge', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://laravel.com/blog/accel-invests-57m-into-laravel', checkedAt: 2026-08-21 }
+  - { field: freeTier, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: contractMinimum, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: supportTiering, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: supportHours, url: 'https://laravel.com/forge/pricing', checkedAt: 2026-12-23 }
+  - { field: software, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: audience, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: apiAvailable, url: 'https://laravel.com/forge/docs', checkedAt: 2026-12-23 }
+  - { field: testDomain, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: staging, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: collaboration, url: 'https://laravel.com/forge', checkedAt: 2026-12-23 }
+  - { field: ownership, url: 'https://laravel.com/blog/accel-invests-57m-into-laravel', checkedAt: 2026-12-23 }
 figure:
   emoji: 💸
   color: rgb(89, 183, 52)
