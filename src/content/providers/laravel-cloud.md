@@ -20,6 +20,7 @@ software:
 deployMethods:
   - git
 managedDatabases:
+  - mysql
   - postgres
   - valkey
 pricingModel: usage-based
@@ -51,28 +52,28 @@ testDomain: included
 staging: included
 collaboration: team
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-24
 sources:
   - { field: hqCountry, url: 'https://laravel.com/cloud', checkedAt: 2026-08-09 }
-  - { field: entryPrice, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-08-01 }
-  - { field: regions, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-08-01 }
-  - { field: managedDatabases, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
-  - { field: pricingModel, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
-  - { field: priceFrom, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-08-02 }
-  - { field: freeTier, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
-  - { field: contractMinimum, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
-  - { field: deployMethods, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
-  - { field: supportTiering, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
+  - { field: entryPrice, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: regions, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: managedDatabases, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: pricingModel, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: priceFrom, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: priceTo, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: currencies, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: billingPeriods, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: freeTier, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: contractMinimum, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: deployMethods, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: supportTiering, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
   - { field: software, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
-  - { field: useCases, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-07-31 }
-  - { field: apiAvailable, url: 'https://laravel.com/cloud/docs/', checkedAt: 2026-08-09 }
-  - { field: testDomain, url: 'https://laravel.com/cloud', checkedAt: 2026-08-12 }
-  - { field: staging, url: 'https://laravel.com/cloud', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://laravel.com/cloud', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://laravel.com/blog/accel-invests-57m-into-laravel', checkedAt: 2026-08-21 }
+  - { field: useCases, url: 'https://laravel.com/cloud/pricing', checkedAt: 2026-12-24 }
+  - { field: apiAvailable, url: 'https://laravel.com/cloud/docs/intro', checkedAt: 2026-12-24 }
+  - { field: testDomain, url: 'https://laravel.com/cloud', checkedAt: 2026-12-24 }
+  - { field: staging, url: 'https://laravel.com/cloud', checkedAt: 2026-12-24 }
+  - { field: collaboration, url: 'https://laravel.com/cloud', checkedAt: 2026-12-24 }
+  - { field: ownership, url: 'https://laravel.com/blog/accel-invests-57m-into-laravel', checkedAt: 2026-12-24 }
 figure:
   emoji: 🧺
   color: rgb(164, 142, 70)
