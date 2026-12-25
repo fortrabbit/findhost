@@ -246,3 +246,4 @@
 2026-12-23	laravel-forge	confirmed	Home, pricing and API docs read; prices, plans, support and sources re-dated; hqCountry and billingTiming not stated on cited pages, left as they were
 2026-12-24	laravel-cloud	confirmed	Home, pricing, docs and blog read; managedDatabases adds MySQL as the pricing page lists it; apiAvailable source repointed to docs intro; software and hqCountry not stated on cited pages, left stale
 2026-12-24	koyeb	stopped	Mistral AI acquisition announced, completion pending closing conditions; status left for a person, Linear MR-538
+2026-12-25	jweiland	confirmed	Home and technical docs read; software, runtimes, managedDatabases, regions and runsOn re-dated; emailHosting, cdnIncluded and sshAccess not stated as cited, left stale

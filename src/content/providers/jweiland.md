@@ -39,15 +39,15 @@ status: active
 emailHosting: included
 cdnIncluded: included
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-25
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: software, url: 'https://jweiland.net', checkedAt: 2026-08-07 }
-  - { field: runtimes, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-08-07 }
-  - { field: managedDatabases, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-08-07 }
+  - { field: software, url: 'https://jweiland.net', checkedAt: 2026-12-25 }
+  - { field: runtimes, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-12-25 }
+  - { field: managedDatabases, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-12-25 }
   - { field: sshAccess, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-08-07 }
-  - { field: regions, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-08-07 }
-  - { field: runsOn, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-08-07 }
+  - { field: regions, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-12-25 }
+  - { field: runsOn, url: 'https://jweiland.net/hosting/hilfe-support/technik.html', checkedAt: 2026-12-25 }
   - { field: emailHosting, url: 'https://jweiland.net', checkedAt: 2026-08-12 }
   - { field: cdnIncluded, url: 'https://jweiland.net', checkedAt: 2026-08-12 }
 figure:
