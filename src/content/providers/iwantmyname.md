@@ -25,14 +25,14 @@ currencies:
 referringSubnets: { now: 784, before: 788 }
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-25
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://iwantmyname.com/', checkedAt: 2026-08-12 }
-  - { field: founded, url: 'https://iwantmyname.com/', checkedAt: 2026-08-12 }
-  - { field: currencies, url: 'https://iwantmyname.com/', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://iwantmyname.com/', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://iwantmyname.com/about', checkedAt: 2026-08-21 }
+  - { field: category, url: 'https://iwantmyname.com/', checkedAt: 2026-12-25 }
+  - { field: founded, url: 'https://iwantmyname.com/', checkedAt: 2026-12-25 }
+  - { field: currencies, url: 'https://iwantmyname.com/', checkedAt: 2026-12-25 }
+  - { field: dnsHosting, url: 'https://iwantmyname.com/', checkedAt: 2026-12-25 }
+  - { field: ownership, url: 'https://iwantmyname.com/about', checkedAt: 2026-12-25 }
 figure:
   emoji: 🏷️
   color: rgb(120, 80, 140)
