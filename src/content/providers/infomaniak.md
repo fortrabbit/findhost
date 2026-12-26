@@ -26,16 +26,16 @@ referringSubnets: { now: 7155, before: 7143 }
 wikidata: Q21117293
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2026-12-26
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q21117293', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q21117293', checkedAt: 2026-12-26 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
   - { field: category, url: 'https://infomaniakstatus.com/', checkedAt: 2026-08-12 }
   - { field: supportChannels, url: 'https://infomaniakstatus.com/', checkedAt: 2026-08-12 }
   - { field: supportHours, url: 'https://infomaniakstatus.com/', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://news.infomaniak.com/en/infomaniak-foundation-sovereign-cloud/', checkedAt: 2026-08-21 }
-  - { field: gpuCapacity, url: 'https://www.infomaniak.com/en/hosting/public-cloud/prices', checkedAt: 2026-09-24 }
-  - { field: gpuCapacity, url: 'https://www.infomaniak.com/en/hosting/ai-services/prices', checkedAt: 2026-09-24 }
+  - { field: ownership, url: 'https://news.infomaniak.com/en/infomaniak-foundation-sovereign-cloud/', checkedAt: 2026-12-26 }
+  - { field: gpuCapacity, url: 'https://www.infomaniak.com/en/hosting/public-cloud/prices', checkedAt: 2026-12-26 }
+  - { field: gpuCapacity, url: 'https://www.infomaniak.com/en/hosting/ai-services/prices', checkedAt: 2026-12-26 }
 figure:
   emoji: ☁️
   color: rgb(0, 51, 102)
