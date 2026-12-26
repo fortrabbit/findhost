@@ -32,14 +32,14 @@ referringSubnets: { now: 600, before: 605 }
 status: active
 staging: included
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-26
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: software, url: 'https://www.hypernode.com', checkedAt: 2026-07-31 }
+  - { field: software, url: 'https://www.hypernode.com', checkedAt: 2026-12-26 }
   - { field: apiAvailable, url: 'https://www.hypernode.com', checkedAt: 2026-07-31 }
   - { field: cliTool, url: 'https://www.hypernode.com', checkedAt: 2026-07-31 }
   - { field: parent, url: 'https://www.hypernode.com', checkedAt: 2026-07-31 }
-  - { field: staging, url: 'https://docs.hypernode.com/', checkedAt: 2026-08-12 }
+  - { field: staging, url: 'https://docs.hypernode.com/', checkedAt: 2026-12-26 }
 figure:
   emoji: 🛒
   color: rgb(78, 102, 164)
