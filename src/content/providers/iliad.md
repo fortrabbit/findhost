@@ -8,7 +8,7 @@ referringSubnets: { now: 846, before: 844 }
 wikidata: Q1239347
 status: unlisted
 addedAt: 2026-08-07
-checkedAt: 2026-08-07
+checkedAt: 2026-12-29
 figure:
   emoji: 📡
   color: rgb(0, 0, 153)
@@ -16,7 +16,7 @@ figure:
   text: French telecoms holding company, parent of Free and Scaleway.
 ai: authored
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q1239347', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q1239347', checkedAt: 2026-12-29 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
 ---
 
