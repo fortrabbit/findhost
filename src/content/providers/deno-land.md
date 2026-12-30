@@ -8,7 +8,7 @@ referringSubnets: { now: 2352, before: 2341 }
 wikidata: Q115203634
 status: unlisted
 addedAt: 2026-08-07
-checkedAt: 2026-08-07
+checkedAt: 2026-12-30
 figure:
   emoji: 🦕
   color: rgb(245, 108, 33)
@@ -16,8 +16,8 @@ figure:
   text: Deno's maker, host to Deno Deploy.
 ai: authored
 sources:
-  - { field: 'Cloudflare move', url: 'https://deno.com/blog/cloudflare', checkedAt: 2026-10-30 }
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q115203634', checkedAt: 2026-09-09 }
+  - { field: 'Cloudflare move', url: 'https://deno.com/blog/cloudflare', checkedAt: 2026-12-30 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q115203634', checkedAt: 2026-12-30 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
 ---
 
