@@ -263,3 +263,4 @@
 2026-12-31	cube-infrastructure	confirmed	Home read (200), Wikidata item read; wikidata source and checkedAt re-dated, nothing else changed
 2026-12-31	cloudone-digital	unreadable	cloudonedigital.com redirects to nexcess.com, no page on its own domain
 2026-12-31	alphabet	unreadable	abc.xyz Cloudflare challenge on home; Wikidata read but not a provider page
+2026-12-31	hugging-face	confirmed	Home, pricing, Spaces and Inference Endpoints docs, status and terms read; sources re-dated, nothing changed
