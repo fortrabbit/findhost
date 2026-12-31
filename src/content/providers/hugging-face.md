@@ -50,22 +50,22 @@ status: active
 testDomain: included
 collaboration: team
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2026-12-31
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q108943604', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q108943604', checkedAt: 2026-12-31 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: priceFrom, url: 'https://huggingface.co/pricing', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://huggingface.co/pricing', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://huggingface.co/pricing', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://huggingface.co/pricing', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://huggingface.co/pricing', checkedAt: 2026-08-01 }
-  - { field: freeTier, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-08-01 }
-  - { field: persistentStorage, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-08-01 }
-  - { field: runtimes, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-08-01 }
-  - { field: deployMethods, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-08-01 }
-  - { field: testDomain, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-08-12 }
-  - { field: gpuCapacity, url: 'https://huggingface.co/docs/inference-endpoints/about', checkedAt: 2026-09-24 }
+  - { field: priceFrom, url: 'https://huggingface.co/pricing', checkedAt: 2026-12-31 }
+  - { field: priceTo, url: 'https://huggingface.co/pricing', checkedAt: 2026-12-31 }
+  - { field: currencies, url: 'https://huggingface.co/pricing', checkedAt: 2026-12-31 }
+  - { field: billingPeriods, url: 'https://huggingface.co/pricing', checkedAt: 2026-12-31 }
+  - { field: pricingModel, url: 'https://huggingface.co/pricing', checkedAt: 2026-12-31 }
+  - { field: freeTier, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-12-31 }
+  - { field: persistentStorage, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-12-31 }
+  - { field: runtimes, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-12-31 }
+  - { field: deployMethods, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-12-31 }
+  - { field: testDomain, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-12-31 }
+  - { field: collaboration, url: 'https://huggingface.co/docs/hub/spaces-overview', checkedAt: 2026-12-31 }
+  - { field: gpuCapacity, url: 'https://huggingface.co/docs/inference-endpoints/about', checkedAt: 2026-12-31 }
 figure:
   emoji: 🤗
   color: rgb(190, 145, 45)
