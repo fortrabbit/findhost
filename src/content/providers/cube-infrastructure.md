@@ -8,9 +8,9 @@ referringSubnets: null
 wikidata: Q131897589
 status: unlisted
 addedAt: 2026-08-07
-checkedAt: 2026-08-07
+checkedAt: 2026-12-31
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q131897589', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q131897589', checkedAt: 2026-12-31 }
 figure:
   emoji: 🏗️
   color: rgb(118, 130, 140)
