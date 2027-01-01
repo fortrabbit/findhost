@@ -55,25 +55,25 @@ certifications:
 referringSubnets: { now: 977, before: 963 }
 status: active
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2027-01-01
 sources:
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: category, url: 'https://www.hostpoint.ch/', checkedAt: 2026-08-12 }
-  - { field: hqCountry, url: 'https://www.hostpoint.ch/', checkedAt: 2026-08-12 }
-  - { field: runtimes, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: software, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: priceFrom, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: entryPrice, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: currencies, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: sshAccess, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: deployMethods, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: managedDatabases, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: backupsIncluded, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://www.hostpoint.ch/', checkedAt: 2026-08-12 }
-  - { field: supportChannels, url: 'https://www.hostpoint.ch/', checkedAt: 2026-08-12 }
-  - { field: supportHours, url: 'https://www.hostpoint.ch/managed-flex-server', checkedAt: 2026-08-12 }
-  - { field: regions, url: 'https://www.hostpoint.ch/', checkedAt: 2026-08-12 }
-  - { field: certifications, url: 'https://www.hostpoint.ch/managed-flex-server', checkedAt: 2026-08-12 }
+  - { field: category, url: 'https://www.hostpoint.ch/', checkedAt: 2027-01-01 }
+  - { field: hqCountry, url: 'https://www.hostpoint.ch/', checkedAt: 2027-01-01 }
+  - { field: runtimes, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: software, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: priceFrom, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: entryPrice, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: currencies, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: sshAccess, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: deployMethods, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: managedDatabases, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: backupsIncluded, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: emailHosting, url: 'https://www.hostpoint.ch/', checkedAt: 2027-01-01 }
+  - { field: supportChannels, url: 'https://www.hostpoint.ch/', checkedAt: 2027-01-01 }
+  - { field: supportHours, url: 'https://www.hostpoint.ch/managed-flex-server', checkedAt: 2027-01-01 }
+  - { field: regions, url: 'https://www.hostpoint.ch/', checkedAt: 2027-01-01 }
+  - { field: certifications, url: 'https://www.hostpoint.ch/managed-flex-server', checkedAt: 2027-01-01 }
 figure:
   emoji: 🇨🇭
   color: rgb(187, 0, 24)
