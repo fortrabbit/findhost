@@ -265,3 +265,4 @@
 2026-12-31	alphabet	unreadable	abc.xyz Cloudflare challenge on home; Wikidata read but not a provider page
 2026-12-31	hugging-face	confirmed	Home, pricing, Spaces and Inference Endpoints docs, status and terms read; sources re-dated, nothing changed
 2027-01-01	hostpoint	confirmed	Home, webhosting and managed-flex pages read (200); prices, software, runtimes, support and certifications still stated; dates only
+2027-01-01	hostim	confirmed	Home, pricing, terms, domains and collaborators pages read (200); freeTier trial to permanent per pricing page free database tiers; apiAvailable source names no API, left as is
