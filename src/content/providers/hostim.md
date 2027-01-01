@@ -28,7 +28,7 @@ billingPeriods:
   - monthly
 billingTiming: arrears
 pricingModel: fixed-tier
-freeTier: trial
+freeTier: permanent
 apiAvailable: public
 social:
   github: https://github.com/hostimdev
@@ -37,30 +37,30 @@ favoriteNote: A year old, priced in the open, and already doing the hard part.
 referringSubnets: null
 status: active
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2027-01-01
 domainRegistration: none
 dnsHosting: none
 collaboration: team
 testDomain: included
 sources:
-  - { field: testDomain, url: 'https://hostim.dev/docs/networking/domains/', checkedAt: 2026-08-12 }
-  - { field: category, url: 'https://hostim.dev', checkedAt: 2026-08-07 }
-  - { field: deployMethods, url: 'https://hostim.dev', checkedAt: 2026-08-07 }
-  - { field: regions, url: 'https://hostim.dev', checkedAt: 2026-08-01 }
-  - { field: hqCountry, url: 'https://hostim.dev', checkedAt: 2026-08-01 }
-  - { field: founded, url: 'https://hostim.dev', checkedAt: 2026-08-01 }
-  - { field: entryPrice, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-02 }
-  - { field: billingTiming, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-02 }
-  - { field: pricingModel, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-01 }
-  - { field: freeTier, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-01 }
+  - { field: testDomain, url: 'https://hostim.dev/docs/networking/domains/', checkedAt: 2027-01-01 }
+  - { field: category, url: 'https://hostim.dev', checkedAt: 2027-01-01 }
+  - { field: deployMethods, url: 'https://hostim.dev', checkedAt: 2027-01-01 }
+  - { field: regions, url: 'https://hostim.dev', checkedAt: 2027-01-01 }
+  - { field: hqCountry, url: 'https://hostim.dev', checkedAt: 2027-01-01 }
+  - { field: founded, url: 'https://hostim.dev', checkedAt: 2027-01-01 }
+  - { field: entryPrice, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: priceFrom, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: priceTo, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: currencies, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: billingPeriods, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: billingTiming, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: pricingModel, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: freeTier, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
   - { field: apiAvailable, url: 'https://hostim.dev', checkedAt: 2026-08-09 }
-  - { field: domainRegistration, url: 'https://hostim.dev/docs/networking/domains/', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://hostim.dev/docs/networking/domains/', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://hostim.dev/docs/getting-started/collaborators/', checkedAt: 2026-08-12 }
+  - { field: domainRegistration, url: 'https://hostim.dev/docs/networking/domains/', checkedAt: 2027-01-01 }
+  - { field: dnsHosting, url: 'https://hostim.dev/docs/networking/domains/', checkedAt: 2027-01-01 }
+  - { field: collaboration, url: 'https://hostim.dev/docs/getting-started/collaborators/', checkedAt: 2027-01-01 }
 figure:
   emoji: 🐳
   color: rgb(67, 106, 168)
