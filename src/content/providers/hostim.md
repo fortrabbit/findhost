@@ -54,7 +54,7 @@ sources:
   - { field: priceTo, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
   - { field: currencies, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
   - { field: billingPeriods, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
-  - { field: billingTiming, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
+  - { field: billingTiming, url: 'https://hostim.dev/pricing/', checkedAt: 2026-08-02 }
   - { field: pricingModel, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
   - { field: freeTier, url: 'https://hostim.dev/pricing/', checkedAt: 2027-01-01 }
   - { field: apiAvailable, url: 'https://hostim.dev', checkedAt: 2026-08-09 }
