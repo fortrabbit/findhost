@@ -65,7 +65,7 @@ sources:
   - { field: priceFrom, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
   - { field: entryPrice, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
   - { field: currencies, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
-  - { field: sshAccess, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
+  - { field: sshAccess, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2026-08-12 }
   - { field: deployMethods, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
   - { field: managedDatabases, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
   - { field: backupsIncluded, url: 'https://www.hostpoint.ch/webhosting', checkedAt: 2027-01-01 }
