@@ -55,23 +55,23 @@ status: active
 emailHosting: included
 domainRegistration: paid-addon
 addedAt: 2026-07-31
-checkedAt: 2026-08-12
+checkedAt: 2027-01-02
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q24945891', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q24945891', checkedAt: 2027-01-02 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: parent, url: 'https://www.ionos-group.com/brands/homepl.html', checkedAt: 2026-08-21 }
-  - { field: regions, url: 'https://home.pl/hosting', checkedAt: 2026-08-01 }
-  - { field: supportHours, url: 'https://home.pl/hosting', checkedAt: 2026-08-01 }
-  - { field: supportChannels, url: 'https://home.pl/hosting', checkedAt: 2026-08-01 }
-  - { field: hqCountry, url: 'https://home.pl/firma/', checkedAt: 2026-08-01 }
-  - { field: pricingModel, url: 'https://home.pl/hosting', checkedAt: 2026-08-01 }
-  - { field: priceFrom, url: 'https://home.pl/hosting', checkedAt: 2026-08-02 }
-  - { field: priceTo, url: 'https://home.pl/hosting', checkedAt: 2026-08-02 }
-  - { field: currencies, url: 'https://home.pl/hosting', checkedAt: 2026-08-02 }
-  - { field: billingPeriods, url: 'https://home.pl/hosting', checkedAt: 2026-08-02 }
-  - { field: emailHosting, url: 'https://home.pl/hosting', checkedAt: 2026-08-12 }
-  - { field: domainRegistration, url: 'https://home.pl/domeny/', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://www.ionos-group.com/brands/homepl.html', checkedAt: 2026-08-21 }
+  - { field: parent, url: 'https://www.ionos-group.com/brands/homepl.html', checkedAt: 2027-01-02 }
+  - { field: regions, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: supportHours, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: supportChannels, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: hqCountry, url: 'https://home.pl/firma/', checkedAt: 2027-01-02 }
+  - { field: pricingModel, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: priceFrom, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: priceTo, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: currencies, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: billingPeriods, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: emailHosting, url: 'https://home.pl/hosting', checkedAt: 2027-01-02 }
+  - { field: domainRegistration, url: 'https://home.pl/domeny/', checkedAt: 2027-01-02 }
+  - { field: ownership, url: 'https://www.ionos-group.com/brands/homepl.html', checkedAt: 2027-01-02 }
 figure:
   emoji: 🏠
   color: rgb(109, 77, 157)
