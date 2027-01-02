@@ -32,18 +32,18 @@ dnsHosting: included
 emailHosting: included
 collaboration: team
 addedAt: 2026-08-12
-checkedAt: 2026-08-12
+checkedAt: 2027-01-02
 sources:
-  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q122639654', checkedAt: 2026-09-09 }
+  - { field: wikidata, url: 'https://www.wikidata.org/wiki/Q122639654', checkedAt: 2027-01-02 }
   - { field: referringSubnets, url: 'https://majestic.com/reports/majestic-million', checkedAt: 2026-09-07 }
-  - { field: runtimes, url: 'https://hestiacp.com/docs/', checkedAt: 2026-08-12 }
-  - { field: managedDatabases, url: 'https://hestiacp.com/docs/', checkedAt: 2026-08-12 }
-  - { field: freeTier, url: 'https://hestiacp.com', checkedAt: 2026-08-12 }
-  - { field: supportChannels, url: 'https://hestiacp.com', checkedAt: 2026-08-12 }
-  - { field: dnsHosting, url: 'https://hestiacp.com/docs/', checkedAt: 2026-08-12 }
-  - { field: emailHosting, url: 'https://hestiacp.com/docs/', checkedAt: 2026-08-12 }
-  - { field: collaboration, url: 'https://hestiacp.com/docs/', checkedAt: 2026-08-12 }
-  - { field: ownership, url: 'https://hestiacp.com/team.html', checkedAt: 2026-08-21 }
+  - { field: runtimes, url: 'https://hestiacp.com/docs/', checkedAt: 2027-01-02 }
+  - { field: managedDatabases, url: 'https://hestiacp.com/docs/', checkedAt: 2027-01-02 }
+  - { field: freeTier, url: 'https://hestiacp.com', checkedAt: 2027-01-02 }
+  - { field: supportChannels, url: 'https://hestiacp.com', checkedAt: 2027-01-02 }
+  - { field: dnsHosting, url: 'https://hestiacp.com/docs/', checkedAt: 2027-01-02 }
+  - { field: emailHosting, url: 'https://hestiacp.com/docs/', checkedAt: 2027-01-02 }
+  - { field: collaboration, url: 'https://hestiacp.com/docs/', checkedAt: 2027-01-02 }
+  - { field: ownership, url: 'https://hestiacp.com/team.html', checkedAt: 2027-01-02 }
 figure:
   emoji: 📊
   color: rgb(52, 73, 94)

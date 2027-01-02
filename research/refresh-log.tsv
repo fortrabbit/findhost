@@ -267,3 +267,4 @@
 2027-01-01	hostpoint	confirmed	Home, webhosting and managed-flex pages read (200); prices, software, runtimes, support and certifications still stated; dates only
 2027-01-01	hostim	confirmed	Home, pricing, terms, domains and collaborators pages read (200); freeTier trial to permanent per pricing page free database tiers; apiAvailable source names no API, left as is
 2027-01-02	home-pl	confirmed	Home, hosting, domains, firma and IONOS brand pages read (200), Wikidata item read; prices, regions, support, parent stated; dates only
+2027-01-02	hestiacp	confirmed	Home, docs, team and Wikidata read; GPLv3, forum, donations and install components still stated; dates only
